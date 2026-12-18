@@ -4178,7 +4178,7 @@
 	</programme>
 	<programme channel="5006" start="20261218020000 +0000" stop="20261218030000 +0000">
 		<title>Insight Episode 29</title>
-		<desc>Insight investigates and analyses topical issues that impact Asia and the rest of the world.</desc>
+		<desc>Taiwan's tourism recovery lags behind its Asian neighbours as mainland Chinese visitors stay away. Can the island reinvent itself and revive its tourism industry without its former biggest market?</desc>
 	</programme>
 	<programme channel="5006" start="20261218030000 +0000" stop="20261218050000 +0000">
 		<title>Asia Now Episode 188</title>
@@ -4202,7 +4202,7 @@
 	</programme>
 	<programme channel="5006" start="20261218090200 +0000" stop="20261218100000 +0000">
 		<title>Insight Episode 29</title>
-		<desc>Insight investigates and analyses topical issues that impact Asia and the rest of the world.</desc>
+		<desc>Taiwan's tourism recovery lags behind its Asian neighbours as mainland Chinese visitors stay away. Can the island reinvent itself and revive its tourism industry without its former biggest market?</desc>
 	</programme>
 	<programme channel="5006" start="20261218100000 +0000" stop="20261218110000 +0000">
 		<title>East Asia Tonight Episode 188</title>
@@ -4314,7 +4314,7 @@
 	</programme>
 	<programme channel="5006" start="20261219050200 +0000" stop="20261219060000 +0000">
 		<title>Insight Episode 29</title>
-		<desc>Insight investigates and analyses topical issues that impact Asia and the rest of the world.</desc>
+		<desc>Taiwan's tourism recovery lags behind its Asian neighbours as mainland Chinese visitors stay away. Can the island reinvent itself and revive its tourism industry without its former biggest market?</desc>
 	</programme>
 	<programme channel="5006" start="20261219060000 +0000" stop="20261219063000 +0000">
 		<title>Asia Now Episode 672</title>
@@ -4590,7 +4590,7 @@
 	</programme>
 	<programme channel="5006" start="20261220170000 +0000" stop="20261220180000 +0000">
 		<title>Insight Episode 29</title>
-		<desc>Insight investigates and analyses topical issues that impact Asia and the rest of the world.</desc>
+		<desc>Taiwan's tourism recovery lags behind its Asian neighbours as mainland Chinese visitors stay away. Can the island reinvent itself and revive its tourism industry without its former biggest market?</desc>
 	</programme>
 	<programme channel="5006" start="20261220180000 +0000" stop="20261220183000 +0000">
 		<title>Singapore Tonight Episode 264</title>
@@ -4654,7 +4654,7 @@
 	</programme>
 	<programme channel="5006" start="20261221090200 +0000" stop="20261221100000 +0000">
 		<title>Insight Episode 29</title>
-		<desc>Insight investigates and analyses topical issues that impact Asia and the rest of the world.</desc>
+		<desc>Taiwan's tourism recovery lags behind its Asian neighbours as mainland Chinese visitors stay away. Can the island reinvent itself and revive its tourism industry without its former biggest market?</desc>
 	</programme>
 	<programme channel="5006" start="20261221100000 +0000" stop="20261221110000 +0000">
 		<title>East Asia Tonight Episode 189</title>
@@ -4698,7 +4698,7 @@
 	</programme>
 	<programme channel="5006" start="20261221190000 +0000" stop="20261221200000 +0000">
 		<title>Insight Episode 29</title>
-		<desc>Insight investigates and analyses topical issues that impact Asia and the rest of the world.</desc>
+		<desc>Taiwan's tourism recovery lags behind its Asian neighbours as mainland Chinese visitors stay away. Can the island reinvent itself and revive its tourism industry without its former biggest market?</desc>
 	</programme>
 	<programme channel="5006" start="20261221200000 +0000" stop="20261221210000 +0000">
 		<title>Asia Tonight Episode 265</title>
@@ -4822,7 +4822,7 @@
 	</programme>
 	<programme channel="5006" start="20261223080000 +0000" stop="20261223090000 +0000">
 		<title>Insight Episode 29</title>
-		<desc>Insight investigates and analyses topical issues that impact Asia and the rest of the world.</desc>
+		<desc>Taiwan's tourism recovery lags behind its Asian neighbours as mainland Chinese visitors stay away. Can the island reinvent itself and revive its tourism industry without its former biggest market?</desc>
 	</programme>
 	<programme channel="5006" start="20261223090000 +0000" stop="20261223090200 +0000">
 		<title>Headline News Episode 913</title>
@@ -12869,8 +12869,8 @@
 		<desc>LaLiga 2026/27</desc>
 	</programme>
 	<programme channel="6126" start="20261219035000 +0000" stop="20261219054000 +0000">
-		<title>LaLiga 2 2026/27: Almeria vs Valladolid Episode 73</title>
-		<desc>LaLiga 2 2026/27</desc>
+		<title>LaLiga 2026/27: Espanyol vs Celta Vigo Episode 160</title>
+		<desc>LaLiga 2026/27</desc>
 	</programme>
 	<programme channel="6126" start="20261219054000 +0000" stop="20261219064000 +0000">
 		<title>Ferrari Challenge Europe Highlights 2026: Barcelona Finals II Episode 8</title>
@@ -12888,13 +12888,13 @@
 		<title>LaLiga Freetour 2026/27: David Larrubia Episode 4</title>
 		<desc>LaLiga Freetour 2026/27</desc>
 	</programme>
-	<programme channel="6126" start="20261219103000 +0000" stop="20261219110000 +0000">
+	<programme channel="6126" start="20261219103000 +0000" stop="20261219122000 +0000">
+		<title>LaLiga 2026/27: Real Betis vs Racing de Santander Episode 155</title>
+		<desc>LaLiga 2026/27</desc>
+	</programme>
+	<programme channel="6126" start="20261219122000 +0000" stop="20261219125500 +0000">
 		<title>LaLiga Show 2026/27: Matchday 17 Episode 17</title>
 		<desc>LaLiga Show 2026/27</desc>
-	</programme>
-	<programme channel="6126" start="20261219110000 +0000" stop="20261219125500 +0000">
-		<title>LaLiga 2 2026/27: Almeria vs Valladolid Episode 73</title>
-		<desc>LaLiga 2 2026/27</desc>
 	</programme>
 	<programme channel="6126" start="20261219125500 +0000" stop="20261219151000 +0000">
 		<title>LaLiga 2026/27: Sevilla vs Racing de Santander (Live) Episode 161</title>
@@ -13597,8 +13597,8 @@
 		<desc>Super Lig 2026/27</desc>
 	</programme>
 	<programme channel="6127" start="20261222060000 +0000" stop="20261222063000 +0000">
-		<title>Premier Padel Highlights 2026: Mexico Major Episode 24</title>
-		<desc>Premier Padel Highlights 2026</desc>
+		<title>Premier Padel Specials: Padel Explained - An Essential Guide</title>
+		<desc>Premier Padel Specials</desc>
 	</programme>
 	<programme channel="6127" start="20261222063000 +0000" stop="20261222082000 +0000">
 		<title>Women's Super League 2026/27: Man City vs Everton Episode 72</title>
@@ -13653,7 +13653,7 @@
 		<desc>This Is Paris 2026/27</desc>
 	</programme>
 	<programme channel="6127" start="20261222234000 +0000" stop="20261223014000 +0000">
-		<title>PSG TV 2026/27: Episode Number 16 Episode 16</title>
+		<title>PSG TV 2026/27: Saint-Pierre Milizac vs PSG - Coupe de France Episode 16</title>
 		<desc>PSG TV 2026/27</desc>
 	</programme>
 	<programme channel="6127" start="20261223014000 +0000" stop="20261223025500 +0000">
@@ -13665,8 +13665,8 @@
 		<desc>FIP World Cup 2026</desc>
 	</programme>
 	<programme channel="6127" start="20261223040500 +0000" stop="20261223043500 +0000">
-		<title>Premier Padel Highlights 2026: Barcelona Finals Episode 25</title>
-		<desc>Premier Padel Highlights 2026</desc>
+		<title>Premier Padel Specials: Padel Explained - An Essential Guide</title>
+		<desc>Premier Padel Specials</desc>
 	</programme>
 	<programme channel="6127" start="20261223043500 +0000" stop="20261223063000 +0000">
 		<title>Women's Super League 2026/27: Man United vs Tottenham Episode 73</title>
@@ -13689,7 +13689,7 @@
 		<desc>This Is Paris 2026/27</desc>
 	</programme>
 	<programme channel="6127" start="20261223123000 +0000" stop="20261223143000 +0000">
-		<title>PSG TV 2026/27: Episode Number 16 Episode 16</title>
+		<title>PSG TV 2026/27: Saint-Pierre Milizac vs PSG - Coupe de France Episode 16</title>
 		<desc>PSG TV 2026/27</desc>
 	</programme>
 	<programme channel="6110" start="20261216160000 +0000" stop="20261216180000 +0000">
@@ -13893,8 +13893,8 @@
 		<desc>UCL Classic Matches</desc>
 	</programme>
 	<programme channel="6110" start="20261219013000 +0000" stop="20261219020000 +0000">
-		<title>ONE Championship Highlights 2026: OFN 50 Episode 11</title>
-		<desc>ONE Championship Highlights 2026</desc>
+		<title>Bundesliga Weekly 2026/27: Episode Number 17 Episode 17</title>
+		<desc>Bundesliga Weekly 2026/27</desc>
 	</programme>
 	<programme channel="6110" start="20261219020000 +0000" stop="20261219060000 +0000">
 		<title>ONE Fight Night 2026: OFN 50: Bravo vs Kouyate (Live) Episode 11</title>
@@ -14045,7 +14045,7 @@
 		<desc>Bundesliga Goals</desc>
 	</programme>
 	<programme channel="6110" start="20261221063000 +0000" stop="20261221070000 +0000">
-		<title>Epic Series - Race The World 2026: Wines2Whales Season Recap &amp; Season 2026 Preview Episode 7</title>
+		<title>Epic Series - Race The World 2026: Swiss Epic Recap Episode 6</title>
 		<desc>Epic Series - Race The World 2026</desc>
 	</programme>
 	<programme channel="6110" start="20261221070000 +0000" stop="20261221080000 +0000">
@@ -14125,7 +14125,7 @@
 		<desc>MUTV: Match Day Review 2026/27</desc>
 	</programme>
 	<programme channel="6110" start="20261222030000 +0000" stop="20261222033000 +0000">
-		<title>Epic Series - Race The World 2026: Wines2Whales Season Recap &amp; Season 2026 Preview Episode 7</title>
+		<title>Epic Series - Race The World 2026: Swiss Epic Recap Episode 6</title>
 		<desc>Epic Series - Race The World 2026</desc>
 	</programme>
 	<programme channel="6110" start="20261222033000 +0000" stop="20261222040000 +0000">
@@ -28966,7 +28966,7 @@
 	</programme>
 	<programme channel="5167" start="20261220010000 +0000" stop="20261220020000 +0000">
 		<title>CNN New Year's Eve Live Episode 9</title>
-		<desc>Anderson Cooper and Andy Cohen co-host CNN's New Year's Eve Live from NYC's Times Square with special guests and performances.</desc>
+		<desc>Anderson Cooper and Andy Cohen celebrate the unscripted moments and unmistakable chemistry of 10 years of New Year's Eve.</desc>
 	</programme>
 	<programme channel="5167" start="20261220020000 +0000" stop="20261220023000 +0000">
 		<title>World Sport Episode 727</title>
@@ -29118,7 +29118,7 @@
 	</programme>
 	<programme channel="5167" start="20261221010000 +0000" stop="20261221020000 +0000">
 		<title>The Whole Story With Anderson Cooper Episode 19</title>
-		<desc>Anderson Cooper hosts a deeply reported series that goes behind the headlines and into the heart of the most important stories of our time.</desc>
+		<desc>John Berman explores the tension between AI's extraordinary promises and the risks of it advancing faster than our ability to control it.</desc>
 	</programme>
 	<programme channel="5167" start="20261221020000 +0000" stop="20261221030000 +0000">
 		<title>Fareed Zakaria GPS Episode 51</title>
@@ -56601,75 +56601,75 @@
 		<desc>A reality show that captures the growing trend of "chon-cance"—a countryside vacation enjoyed by foreigners living in cities across Korea. More than just a getaway, the show follows the group as they unwind, enjoy...</desc>
 	</programme>
 	<programme channel="5258" start="20261220160000 +0000" stop="20261220170000 +0000">
-		<title>Gugak: The Music of Korea Episode 150</title>
+		<title>Gugak: The Music of Korea Episode 151</title>
 		<desc>This programme aims to deliver traditional Korean music to you through high-quality performances.</desc>
 	</programme>
 	<programme channel="5258" start="20261220170000 +0000" stop="20261220180000 +0000">
-		<title>K-PopCon</title>
+		<title>K-PopCon Episode 2</title>
 		<desc>K-POPCON! The first-ever showcase diving deep into the universe, album tracks, distinct member characters, and daily routines of rising K-POP super rookies.</desc>
 	</programme>
 	<programme channel="5258" start="20261220180000 +0000" stop="20261220183000 +0000">
-		<title>The Making of K-Pop Episode 6</title>
+		<title>The Making of K-Pop Episode 8</title>
 		<desc>How Did Kpop Captivate the World? Long before BTS and BLACKPINK became household names, pioneering artists and producers were breaking boundaries and shaping a new sound. Their passion and creativity laid the...</desc>
 	</programme>
 	<programme channel="5258" start="20261220183000 +0000" stop="20261220190000 +0000">
-		<title>Pocket Soundtrack Episode 7</title>
+		<title>Pocket Soundtrack Episode 8</title>
 		<desc>"A fan's story becomes music, and the music becomes a playlist. "Imagine your favorite K-Pop artist reading your personal story, choosing a song just for you, and performing it live! "Pocket Soundtrack" is a...</desc>
 	</programme>
 	<programme channel="5258" start="20261220190000 +0000" stop="20261220193000 +0000">
-		<title>Premium Collection Episode 215</title>
+		<title>Premium Collection Episode 216</title>
 		<desc>60 minute documentary series comprising an eclectic selection of broad subjects.</desc>
 	</programme>
 	<programme channel="5258" start="20261220193000 +0000" stop="20261220200000 +0000">
-		<title>Arirang Special Episode 233</title>
+		<title>Arirang Special Episode 235</title>
 		<desc>Arirang Special features a variety of unique and special programs produced by Arirang TV. These exciting programs will open your eyes to a new part of the world.</desc>
 	</programme>
 	<programme channel="5258" start="20261220200000 +0000" stop="20261220203000 +0000">
-		<title>Moo No Plan Episode 10</title>
+		<title>Moo No Plan Episode 13</title>
 		<desc>A no-rules, real-life food documentary that unfolds somewhere between No Plan and Jun Hyun-moo's Plan. The show explores local restaurants and hot spots recommended by neighborhood residents.</desc>
 	</programme>
 	<programme channel="5258" start="20261220203000 +0000" stop="20261220210000 +0000">
-		<title>Moo No Plan Episode 11</title>
+		<title>Moo No Plan Episode 14</title>
 		<desc>A no-rules, real-life food documentary that unfolds somewhere between No Plan and Jun Hyun-moo's Plan. The show explores local restaurants and hot spots recommended by neighborhood residents.</desc>
 	</programme>
 	<programme channel="5258" start="20261220210000 +0000" stop="20261220213000 +0000">
-		<title>Moo No Plan Episode 12</title>
+		<title>Moo No Plan Episode 15</title>
 		<desc>A no-rules, real-life food documentary that unfolds somewhere between No Plan and Jun Hyun-moo's Plan. The show explores local restaurants and hot spots recommended by neighborhood residents.</desc>
 	</programme>
 	<programme channel="5258" start="20261220213000 +0000" stop="20261220220000 +0000">
-		<title>I'm Live Episode 448</title>
+		<title>I'm Live Episode 449</title>
 		<desc>[LIVE.ON], a live concert by Korean indie badns! you'll look forward to every day. Enjoy from the comfort of your home!</desc>
 	</programme>
 	<programme channel="5258" start="20261220220000 +0000" stop="20261220223000 +0000">
-		<title>Diplomat's Archive: Hidden Stories Episode 37</title>
-		<desc>As of April 2025, S. Korea has established diplomatic relations with a total of 194 countries. Among them are countries that have had ties and exchanges with Korea for hundreds of years. With such long-standing...</desc>
+		<title>Regional Tastes, Chungcheong</title>
+		<desc>An archive video produced to record the local foods of various regions across South Korea. It shares stories about the recipe, history, and characteristics of each regional dish.</desc>
 	</programme>
 	<programme channel="5258" start="20261220223000 +0000" stop="20261220225000 +0000">
-		<title>K-Arts Artists Episode 19</title>
+		<title>K-Arts Artists Episode 22</title>
 		<desc>Connecting Artists' Today and Tomorrow.We share the stories of artists moving toward the future, while capturing the vibrant essence of the arts through performances, exhibitions, education, and creation, and...</desc>
 	</programme>
 	<programme channel="5258" start="20261220225000 +0000" stop="20261220230000 +0000">
-		<title>Heritage Walks with Little Friend Episode 13</title>
+		<title>Heritage Walks with Little Friend Episode 4</title>
 		<desc>A cultural heritage walk accompanied by Maltese Byeol-yi and Yorkshire Terrier Kka-mi. Produced to offer information including walk tips and precautions to those who intend to visit national heritage with their pets.</desc>
 	</programme>
 	<programme channel="5258" start="20261220230000 +0000" stop="20261220233000 +0000">
-		<title>Moo No Plan Episode 6</title>
+		<title>Moo No Plan Episode 11</title>
 		<desc>A no-rules, real-life food documentary that unfolds somewhere between No Plan and Jun Hyun-moo's Plan. The show explores local restaurants and hot spots recommended by neighborhood residents.</desc>
 	</programme>
 	<programme channel="5258" start="20261220233000 +0000" stop="20261220235000 +0000">
-		<title>K-Culture Minutes: K-Now Episode 50</title>
+		<title>K-Culture Minutes: K-Now Episode 51</title>
 		<desc>[K-CULTURE MINUTES] is a daily series of cultural programs designed to bring viewers closer to the everyday cultures of Korea.</desc>
 	</programme>
 	<programme channel="5258" start="20261220235000 +0000" stop="20261221000000 +0000">
-		<title>Hello, K-Heritage</title>
+		<title>Hello, K-Heritage Episode 6</title>
 		<desc>Hello, K-Heritage! A journey to discover the Korean heritage hidden in your favorite K-content. What stories lie behind those unforgettable scenes from our favorite Korean shows? From the streets where K-drama...</desc>
 	</programme>
 	<programme channel="5258" start="20261221000000 +0000" stop="20261221003000 +0000">
-		<title>SmartBiz Accelerators Episode 265</title>
+		<title>SmartBiz Accelerators Episode 250</title>
 		<desc>Along with the strengthened manufacturing capabilities of various countries all around the world, "Smart Factory" has garnered a lot of attention in the global market. And the government has unveiled and promoted a...</desc>
 	</programme>
 	<programme channel="5258" start="20261221003000 +0000" stop="20261221010000 +0000">
-		<title>Countryside Escape</title>
+		<title>Countryside Escape Episode 6</title>
 		<desc>A reality show that captures the growing trend of "chon-cance"—a countryside vacation enjoyed by foreigners living in cities across Korea. More than just a getaway, the show follows the group as they unwind, enjoy...</desc>
 	</programme>
 	<programme channel="5258" start="20261221010000 +0000" stop="20261221013000 +0000">
@@ -56689,11 +56689,11 @@
 		<desc>News program on Arirang TV.</desc>
 	</programme>
 	<programme channel="5258" start="20261221033000 +0000" stop="20261221040000 +0000">
-		<title>SmartBiz Accelerators Episode 265</title>
+		<title>SmartBiz Accelerators Episode 250</title>
 		<desc>Along with the strengthened manufacturing capabilities of various countries all around the world, "Smart Factory" has garnered a lot of attention in the global market. And the government has unveiled and promoted a...</desc>
 	</programme>
 	<programme channel="5258" start="20261221040000 +0000" stop="20261221050000 +0000">
-		<title>Performarts Reload Episode 20</title>
+		<title>Performarts Reload Episode 37</title>
 		<desc>PerformArts Reload takes you to the world of sage cultural arts! We are delighted to help you open your eyes to the new dynamics of K-cultures&amp;arts, offering a variety of artsy stages in gugak, classical music,...</desc>
 	</programme>
 	<programme channel="5258" start="20261221050000 +0000" stop="20261221053000 +0000">
@@ -56705,27 +56705,27 @@
 		<desc>NEWs Generation is Arirang TV's daily news program covering latest trends and current affairs affecting people in their twenties and thirties. It opens discussions with millennial and Gen Z panelists and experts who...</desc>
 	</programme>
 	<programme channel="5258" start="20261221060000 +0000" stop="20261221063000 +0000">
-		<title>Moo No Plan Episode 6</title>
+		<title>Moo No Plan Episode 11</title>
 		<desc>A no-rules, real-life food documentary that unfolds somewhere between No Plan and Jun Hyun-moo's Plan. The show explores local restaurants and hot spots recommended by neighborhood residents.</desc>
 	</programme>
 	<programme channel="5258" start="20261221063000 +0000" stop="20261221065000 +0000">
-		<title>K-Culture Minutes: K-Now Episode 50</title>
+		<title>K-Culture Minutes: K-Now Episode 51</title>
 		<desc>[K-CULTURE MINUTES] is a daily series of cultural programs designed to bring viewers closer to the everyday cultures of Korea.</desc>
 	</programme>
 	<programme channel="5258" start="20261221065000 +0000" stop="20261221070000 +0000">
-		<title>Hello, K-Heritage</title>
+		<title>Hello, K-Heritage Episode 6</title>
 		<desc>Hello, K-Heritage! A journey to discover the Korean heritage hidden in your favorite K-content. What stories lie behind those unforgettable scenes from our favorite Korean shows? From the streets where K-drama...</desc>
 	</programme>
 	<programme channel="5258" start="20261221070000 +0000" stop="20261221072000 +0000">
-		<title>Arirang Special Episode 197</title>
+		<title>Arirang Special Episode 194</title>
 		<desc>Arirang Special features a variety of unique and special programs produced by Arirang TV. These exciting programs will open your eyes to a new part of the world.</desc>
 	</programme>
 	<programme channel="5258" start="20261221072000 +0000" stop="20261221073000 +0000">
-		<title>Exploring Korean Literature B Episode 16</title>
-		<desc>There is a growing interest in Korean literature among readers from around the world and so we bring Korean classics to Korean modern literature to viewers in this special series under three themes.</desc>
+		<title>Koreans Are Weird!?</title>
+		<desc>Koreans Are Weird!?</desc>
 	</programme>
 	<programme channel="5258" start="20261221073000 +0000" stop="20261221080000 +0000">
-		<title>SmartBiz Accelerators Episode 265</title>
+		<title>SmartBiz Accelerators Episode 250</title>
 		<desc>Along with the strengthened manufacturing capabilities of various countries all around the world, "Smart Factory" has garnered a lot of attention in the global market. And the government has unveiled and promoted a...</desc>
 	</programme>
 	<programme channel="5258" start="20261221080000 +0000" stop="20261221083000 +0000">
@@ -56736,16 +56736,16 @@
 		<title>Press Perspective</title>
 		<desc>Press Perspective is a daily panel session with members of the press as well as pundits on issues of interest largely pertaining to South Korea.</desc>
 	</programme>
-	<programme channel="5258" start="20261221090000 +0000" stop="20261221101000 +0000">
-		<title>Show K-pop Episode 9</title>
-		<desc>Music has crossed borders, but the charts are still bound within them. A stage in Seoul and lightsticks in Brazil, early-morning streaming in Manila and fan accounts in Paris. What moves K-POP today are the people...</desc>
+	<programme channel="5258" start="20261221090000 +0000" stop="20261221100000 +0000">
+		<title>Performarts Reload Episode 37</title>
+		<desc>PerformArts Reload takes you to the world of sage cultural arts! We are delighted to help you open your eyes to the new dynamics of K-cultures&amp;arts, offering a variety of artsy stages in gugak, classical music,...</desc>
 	</programme>
-	<programme channel="5258" start="20261221101000 +0000" stop="20261221103000 +0000">
-		<title>K-Culture Minutes: K-People Episode 28</title>
-		<desc>[K-CULTURE MINUTES] is a daily series of cultural programs designed to bring viewers closer to the everyday cultures of Korea.</desc>
+	<programme channel="5258" start="20261221100000 +0000" stop="20261221103000 +0000">
+		<title>Regional Tastes, Chungcheong</title>
+		<desc>An archive video produced to record the local foods of various regions across South Korea. It shares stories about the recipe, history, and characteristics of each regional dish.</desc>
 	</programme>
 	<programme channel="5258" start="20261221103000 +0000" stop="20261221110000 +0000">
-		<title>Countryside Escape</title>
+		<title>Countryside Escape Episode 6</title>
 		<desc>A reality show that captures the growing trend of "chon-cance"—a countryside vacation enjoyed by foreigners living in cities across Korea. More than just a getaway, the show follows the group as they unwind, enjoy...</desc>
 	</programme>
 	<programme channel="5258" start="20261221110000 +0000" stop="20261221113000 +0000">
@@ -56761,23 +56761,23 @@
 		<desc>Dive deeper into the heart of Korean culture with daily K-entertainment issues and AI culture news, K-culture in photos, as well as in-studio and overseas guests who connect Korea and the world through their unique...</desc>
 	</programme>
 	<programme channel="5258" start="20261221123000 +0000" stop="20261221125000 +0000">
-		<title>K-Culture Minutes: K-Now Episode 50</title>
+		<title>K-Culture Minutes: K-Now Episode 51</title>
 		<desc>[K-CULTURE MINUTES] is a daily series of cultural programs designed to bring viewers closer to the everyday cultures of Korea.</desc>
 	</programme>
 	<programme channel="5258" start="20261221125000 +0000" stop="20261221130000 +0000">
-		<title>Hello, K-Heritage</title>
+		<title>Hello, K-Heritage Episode 6</title>
 		<desc>Hello, K-Heritage! A journey to discover the Korean heritage hidden in your favorite K-content. What stories lie behind those unforgettable scenes from our favorite Korean shows? From the streets where K-drama...</desc>
 	</programme>
 	<programme channel="5258" start="20261221130000 +0000" stop="20261221132000 +0000">
-		<title>Arirang Special Episode 197</title>
+		<title>Arirang Special Episode 194</title>
 		<desc>Arirang Special features a variety of unique and special programs produced by Arirang TV. These exciting programs will open your eyes to a new part of the world.</desc>
 	</programme>
 	<programme channel="5258" start="20261221132000 +0000" stop="20261221133000 +0000">
-		<title>Exploring Korean Literature B Episode 16</title>
+		<title>Exploring Korean Literature B Episode 17</title>
 		<desc>There is a growing interest in Korean literature among readers from around the world and so we bring Korean classics to Korean modern literature to viewers in this special series under three themes.</desc>
 	</programme>
 	<programme channel="5258" start="20261221133000 +0000" stop="20261221140000 +0000">
-		<title>SmartBiz Accelerators Episode 265</title>
+		<title>SmartBiz Accelerators Episode 250</title>
 		<desc>Along with the strengthened manufacturing capabilities of various countries all around the world, "Smart Factory" has garnered a lot of attention in the global market. And the government has unveiled and promoted a...</desc>
 	</programme>
 	<programme channel="5258" start="20261221140000 +0000" stop="20261221143000 +0000">
@@ -56785,35 +56785,35 @@
 		<desc>Press Perspective is a daily panel session with members of the press as well as pundits on issues of interest largely pertaining to South Korea.</desc>
 	</programme>
 	<programme channel="5258" start="20261221143000 +0000" stop="20261221145000 +0000">
-		<title>The Grand Heritage K-ASMR Episode 18</title>
+		<title>The Grand Heritage K-ASMR Episode 19</title>
 		<desc>The Grand Heritage presents the historical value and hidden stories of Korea's world-famous cultural heritage in an aesthetic format helping our global viewers get a better understanding of Korea's cultural assets.</desc>
 	</programme>
 	<programme channel="5258" start="20261221145000 +0000" stop="20261221150000 +0000">
-		<title>The Grand Heritage Episode 176</title>
-		<desc>The Grand Heritage presents the historical value and hidden stories of Korea's world-famous cultural heritage in an aesthetic format helping our global viewers get a better understanding of Korea's cultural assets.</desc>
+		<title>Koreans Are Weird!?</title>
+		<desc>Koreans Are Weird!?</desc>
 	</programme>
 	<programme channel="5258" start="20261221150000 +0000" stop="20261221153000 +0000">
 		<title>News Generation</title>
 		<desc>NEWs Generation is Arirang TV's daily news program covering latest trends and current affairs affecting people in their twenties and thirties. It opens discussions with millennial and Gen Z panelists and experts who...</desc>
 	</programme>
 	<programme channel="5258" start="20261221153000 +0000" stop="20261221160000 +0000">
-		<title>Moo No Plan Episode 6</title>
+		<title>Moo No Plan Episode 11</title>
 		<desc>A no-rules, real-life food documentary that unfolds somewhere between No Plan and Jun Hyun-moo's Plan. The show explores local restaurants and hot spots recommended by neighborhood residents.</desc>
 	</programme>
 	<programme channel="5258" start="20261221160000 +0000" stop="20261221162000 +0000">
-		<title>K-Culture Minutes: K-Now Episode 45</title>
+		<title>K-Culture Minutes: K-Now Episode 46</title>
 		<desc>[K-CULTURE MINUTES] is a daily series of cultural programs designed to bring viewers closer to the everyday cultures of Korea.</desc>
 	</programme>
 	<programme channel="5258" start="20261221162000 +0000" stop="20261221163000 +0000">
-		<title>Heritage Walks with Little Friend Episode 7</title>
+		<title>Heritage Walks with Little Friend Episode 8</title>
 		<desc>A cultural heritage walk accompanied by Maltese Byeol-yi and Yorkshire Terrier Kka-mi. Produced to offer information including walk tips and precautions to those who intend to visit national heritage with their pets.</desc>
 	</programme>
 	<programme channel="5258" start="20261221163000 +0000" stop="20261221170000 +0000">
-		<title>Countryside Escape Episode 3</title>
+		<title>Countryside Escape Episode 5</title>
 		<desc>A reality show that captures the growing trend of "chon-cance"—a countryside vacation enjoyed by foreigners living in cities across Korea. More than just a getaway, the show follows the group as they unwind, enjoy...</desc>
 	</programme>
 	<programme channel="5258" start="20261221170000 +0000" stop="20261221180000 +0000">
-		<title>Performarts Reload Episode 20</title>
+		<title>Performarts Reload Episode 37</title>
 		<desc>PerformArts Reload takes you to the world of sage cultural arts! We are delighted to help you open your eyes to the new dynamics of K-cultures&amp;arts, offering a variety of artsy stages in gugak, classical music,...</desc>
 	</programme>
 	<programme channel="5258" start="20261221180000 +0000" stop="20261221183000 +0000">
@@ -56821,7 +56821,7 @@
 		<desc>Dive deeper into the heart of Korean culture with daily K-entertainment issues and AI culture news, K-culture in photos, as well as in-studio and overseas guests who connect Korea and the world through their unique...</desc>
 	</programme>
 	<programme channel="5258" start="20261221183000 +0000" stop="20261221190000 +0000">
-		<title>SmartBiz Accelerators Episode 265</title>
+		<title>SmartBiz Accelerators Episode 250</title>
 		<desc>Along with the strengthened manufacturing capabilities of various countries all around the world, "Smart Factory" has garnered a lot of attention in the global market. And the government has unveiled and promoted a...</desc>
 	</programme>
 	<programme channel="5258" start="20261221190000 +0000" stop="20261221193000 +0000">
@@ -56829,19 +56829,19 @@
 		<desc>Ranging from politics, economy, foreign policy and culture, "Within the Frame" is a daily in-depth analysis show, delving deeper into different topics every day. With a panel of experts, "Within the Frame" will...</desc>
 	</programme>
 	<programme channel="5258" start="20261221193000 +0000" stop="20261221195000 +0000">
-		<title>K-Culture Minutes: K-Now Episode 50</title>
+		<title>K-Culture Minutes: K-Now Episode 51</title>
 		<desc>[K-CULTURE MINUTES] is a daily series of cultural programs designed to bring viewers closer to the everyday cultures of Korea.</desc>
 	</programme>
 	<programme channel="5258" start="20261221195000 +0000" stop="20261221200000 +0000">
-		<title>Hello, K-Heritage</title>
+		<title>Hello, K-Heritage Episode 6</title>
 		<desc>Hello, K-Heritage! A journey to discover the Korean heritage hidden in your favorite K-content. What stories lie behind those unforgettable scenes from our favorite Korean shows? From the streets where K-drama...</desc>
 	</programme>
 	<programme channel="5258" start="20261221200000 +0000" stop="20261221203000 +0000">
-		<title>Countryside Escape</title>
+		<title>Countryside Escape Episode 6</title>
 		<desc>A reality show that captures the growing trend of "chon-cance"—a countryside vacation enjoyed by foreigners living in cities across Korea. More than just a getaway, the show follows the group as they unwind, enjoy...</desc>
 	</programme>
 	<programme channel="5258" start="20261221203000 +0000" stop="20261221205000 +0000">
-		<title>The Grand Heritage K-ASMR Episode 18</title>
+		<title>The Grand Heritage K-ASMR Episode 19</title>
 		<desc>The Grand Heritage presents the historical value and hidden stories of Korea's world-famous cultural heritage in an aesthetic format helping our global viewers get a better understanding of Korea's cultural assets.</desc>
 	</programme>
 	<programme channel="5258" start="20261221205000 +0000" stop="20261221210000 +0000">
@@ -56849,39 +56849,39 @@
 		<desc>Arirang Special features a variety of unique and special programs produced by Arirang TV. These exciting programs will open your eyes to a new part of the world.</desc>
 	</programme>
 	<programme channel="5258" start="20261221210000 +0000" stop="20261221220000 +0000">
-		<title>Performarts Reload Episode 20</title>
+		<title>Performarts Reload Episode 37</title>
 		<desc>PerformArts Reload takes you to the world of sage cultural arts! We are delighted to help you open your eyes to the new dynamics of K-cultures&amp;arts, offering a variety of artsy stages in gugak, classical music,...</desc>
 	</programme>
 	<programme channel="5258" start="20261221220000 +0000" stop="20261221223000 +0000">
-		<title>Arirang Special Episode 37</title>
-		<desc>Arirang Special features a variety of unique and special programs produced by Arirang TV. These exciting programs will open your eyes to a new part of the world.</desc>
+		<title>With Science, We Live Episode 4</title>
+		<desc>Humanity has learned from the past, transcended the present, and dreamed of the future."With Science, We Live"explores the frontiers of science alongside some of the world's leading thinkers, offering insights into...</desc>
 	</programme>
 	<programme channel="5258" start="20261221223000 +0000" stop="20261221225000 +0000">
-		<title>K-Arts Artists Episode 20</title>
+		<title>K-Arts Artists Episode 23</title>
 		<desc>Connecting Artists' Today and Tomorrow.We share the stories of artists moving toward the future, while capturing the vibrant essence of the arts through performances, exhibitions, education, and creation, and...</desc>
 	</programme>
 	<programme channel="5258" start="20261221225000 +0000" stop="20261221230000 +0000">
-		<title>Heritage Walks with Little Friend Episode 14</title>
+		<title>Heritage Walks with Little Friend Episode 5</title>
 		<desc>A cultural heritage walk accompanied by Maltese Byeol-yi and Yorkshire Terrier Kka-mi. Produced to offer information including walk tips and precautions to those who intend to visit national heritage with their pets.</desc>
 	</programme>
 	<programme channel="5258" start="20261221230000 +0000" stop="20261221233000 +0000">
-		<title>Moo No Plan Episode 7</title>
+		<title>Moo No Plan Episode 12</title>
 		<desc>A no-rules, real-life food documentary that unfolds somewhere between No Plan and Jun Hyun-moo's Plan. The show explores local restaurants and hot spots recommended by neighborhood residents.</desc>
 	</programme>
 	<programme channel="5258" start="20261221233000 +0000" stop="20261221235000 +0000">
-		<title>K-Culture Minutes: K-People Episode 50</title>
+		<title>K-Culture Minutes: K-People Episode 51</title>
 		<desc>[K-CULTURE MINUTES] is a daily series of cultural programs designed to bring viewers closer to the everyday cultures of Korea.</desc>
 	</programme>
 	<programme channel="5258" start="20261221235000 +0000" stop="20261222000000 +0000">
-		<title>Hello, K-Heritage Episode 2</title>
+		<title>Hello, K-Heritage Episode 7</title>
 		<desc>Hello, K-Heritage! A journey to discover the Korean heritage hidden in your favorite K-content. What stories lie behind those unforgettable scenes from our favorite Korean shows? From the streets where K-drama...</desc>
 	</programme>
 	<programme channel="5258" start="20261222000000 +0000" stop="20261222003000 +0000">
-		<title>Diplomat's Archive: Hidden Stories Episode 38</title>
+		<title>Diplomat's Archive: Hidden Stories Episode 40</title>
 		<desc>As of April 2025, S. Korea has established diplomatic relations with a total of 194 countries. Among them are countries that have had ties and exchanges with Korea for hundreds of years. With such long-standing...</desc>
 	</programme>
 	<programme channel="5258" start="20261222003000 +0000" stop="20261222010000 +0000">
-		<title>Countryside Escape Episode 2</title>
+		<title>Countryside Escape Episode 7</title>
 		<desc>A reality show that captures the growing trend of "chon-cance"—a countryside vacation enjoyed by foreigners living in cities across Korea. More than just a getaway, the show follows the group as they unwind, enjoy...</desc>
 	</programme>
 	<programme channel="5258" start="20261222010000 +0000" stop="20261222013000 +0000">
@@ -56893,7 +56893,7 @@
 		<desc>NEWs Generation is Arirang TV's daily news program covering latest trends and current affairs affecting people in their twenties and thirties. It opens discussions with millennial and Gen Z panelists and experts who...</desc>
 	</programme>
 	<programme channel="5258" start="20261222020000 +0000" stop="20261222030000 +0000">
-		<title>Culture Crunch Episode 2</title>
+		<title>Culture Crunch</title>
 		<desc>Want to know more about K-culture? Crunch on a different flavour of K-culture every day with me, Su Jung on Culture Crunch!</desc>
 	</programme>
 	<programme channel="5258" start="20261222030000 +0000" stop="20261222033000 +0000">
@@ -56901,11 +56901,11 @@
 		<desc>News program on Arirang TV.</desc>
 	</programme>
 	<programme channel="5258" start="20261222033000 +0000" stop="20261222040000 +0000">
-		<title>Arirang Special Episode 37</title>
-		<desc>Arirang Special features a variety of unique and special programs produced by Arirang TV. These exciting programs will open your eyes to a new part of the world.</desc>
+		<title>Diplomat's Archive: Hidden Stories Episode 40</title>
+		<desc>As of April 2025, S. Korea has established diplomatic relations with a total of 194 countries. Among them are countries that have had ties and exchanges with Korea for hundreds of years. With such long-standing...</desc>
 	</programme>
 	<programme channel="5258" start="20261222040000 +0000" stop="20261222050000 +0000">
-		<title>Gugak: The Music of Korea Episode 152</title>
+		<title>Gugak: The Music of Korea Episode 153</title>
 		<desc>This programme aims to deliver traditional Korean music to you through high-quality performances.</desc>
 	</programme>
 	<programme channel="5258" start="20261222050000 +0000" stop="20261222053000 +0000">
@@ -56917,27 +56917,27 @@
 		<desc>NEWs Generation is Arirang TV's daily news program covering latest trends and current affairs affecting people in their twenties and thirties. It opens discussions with millennial and Gen Z panelists and experts who...</desc>
 	</programme>
 	<programme channel="5258" start="20261222060000 +0000" stop="20261222063000 +0000">
-		<title>Moo No Plan Episode 7</title>
+		<title>Moo No Plan Episode 12</title>
 		<desc>A no-rules, real-life food documentary that unfolds somewhere between No Plan and Jun Hyun-moo's Plan. The show explores local restaurants and hot spots recommended by neighborhood residents.</desc>
 	</programme>
 	<programme channel="5258" start="20261222063000 +0000" stop="20261222065000 +0000">
-		<title>K-Culture Minutes: K-People Episode 50</title>
+		<title>K-Culture Minutes: K-People Episode 51</title>
 		<desc>[K-CULTURE MINUTES] is a daily series of cultural programs designed to bring viewers closer to the everyday cultures of Korea.</desc>
 	</programme>
 	<programme channel="5258" start="20261222065000 +0000" stop="20261222070000 +0000">
-		<title>Hello, K-Heritage Episode 2</title>
+		<title>Hello, K-Heritage Episode 7</title>
 		<desc>Hello, K-Heritage! A journey to discover the Korean heritage hidden in your favorite K-content. What stories lie behind those unforgettable scenes from our favorite Korean shows? From the streets where K-drama...</desc>
 	</programme>
 	<programme channel="5258" start="20261222070000 +0000" stop="20261222072000 +0000">
-		<title>Arirang Special Episode 198</title>
+		<title>Arirang Special Episode 195</title>
 		<desc>Arirang Special features a variety of unique and special programs produced by Arirang TV. These exciting programs will open your eyes to a new part of the world.</desc>
 	</programme>
 	<programme channel="5258" start="20261222072000 +0000" stop="20261222073000 +0000">
-		<title>Arirang Special Episode 15</title>
-		<desc>Arirang Special features a variety of unique and special programs produced by Arirang TV. These exciting programs will open your eyes to a new part of the world.</desc>
+		<title>Koreans Are Weird!? Episode 2</title>
+		<desc>Koreans Are Weird!?</desc>
 	</programme>
 	<programme channel="5258" start="20261222073000 +0000" stop="20261222080000 +0000">
-		<title>Diplomat's Archive: Hidden Stories Episode 38</title>
+		<title>Diplomat's Archive: Hidden Stories Episode 40</title>
 		<desc>As of April 2025, S. Korea has established diplomatic relations with a total of 194 countries. Among them are countries that have had ties and exchanges with Korea for hundreds of years. With such long-standing...</desc>
 	</programme>
 	<programme channel="5258" start="20261222080000 +0000" stop="20261222083000 +0000">
@@ -56949,15 +56949,15 @@
 		<desc>Press Perspective is a daily panel session with members of the press as well as pundits on issues of interest largely pertaining to South Korea.</desc>
 	</programme>
 	<programme channel="5258" start="20261222090000 +0000" stop="20261222100000 +0000">
-		<title>Gugak: The Music of Korea Episode 152</title>
+		<title>Gugak: The Music of Korea Episode 153</title>
 		<desc>This programme aims to deliver traditional Korean music to you through high-quality performances.</desc>
 	</programme>
 	<programme channel="5258" start="20261222100000 +0000" stop="20261222103000 +0000">
-		<title>COP31: Turning Pledges to Progress</title>
-		<desc>COP31: Turning Pledges to Progress</desc>
+		<title>With Science, We Live Episode 4</title>
+		<desc>Humanity has learned from the past, transcended the present, and dreamed of the future."With Science, We Live"explores the frontiers of science alongside some of the world's leading thinkers, offering insights into...</desc>
 	</programme>
 	<programme channel="5258" start="20261222103000 +0000" stop="20261222110000 +0000">
-		<title>Countryside Escape Episode 2</title>
+		<title>Countryside Escape Episode 7</title>
 		<desc>A reality show that captures the growing trend of "chon-cance"—a countryside vacation enjoyed by foreigners living in cities across Korea. More than just a getaway, the show follows the group as they unwind, enjoy...</desc>
 	</programme>
 	<programme channel="5258" start="20261222110000 +0000" stop="20261222113000 +0000">
@@ -56965,7 +56965,7 @@
 		<desc>News programme.</desc>
 	</programme>
 	<programme channel="5258" start="20261222113000 +0000" stop="20261222120000 +0000">
-		<title>Within the Frame</title>
+		<title>Within the Frame Episode 2</title>
 		<desc>Ranging from politics, economy, foreign policy and culture, "Within the Frame" is a daily in-depth analysis show, delving deeper into different topics every day. With a panel of experts, "Within the Frame" will...</desc>
 	</programme>
 	<programme channel="5258" start="20261222120000 +0000" stop="20261222123000 +0000">
@@ -56973,15 +56973,15 @@
 		<desc>Dive deeper into the heart of Korean culture with daily K-entertainment issues and AI culture news, K-culture in photos, as well as in-studio and overseas guests who connect Korea and the world through their unique...</desc>
 	</programme>
 	<programme channel="5258" start="20261222123000 +0000" stop="20261222125000 +0000">
-		<title>K-Culture Minutes: K-People Episode 50</title>
+		<title>K-Culture Minutes: K-People Episode 51</title>
 		<desc>[K-CULTURE MINUTES] is a daily series of cultural programs designed to bring viewers closer to the everyday cultures of Korea.</desc>
 	</programme>
 	<programme channel="5258" start="20261222125000 +0000" stop="20261222130000 +0000">
-		<title>Hello, K-Heritage Episode 2</title>
+		<title>Hello, K-Heritage Episode 7</title>
 		<desc>Hello, K-Heritage! A journey to discover the Korean heritage hidden in your favorite K-content. What stories lie behind those unforgettable scenes from our favorite Korean shows? From the streets where K-drama...</desc>
 	</programme>
 	<programme channel="5258" start="20261222130000 +0000" stop="20261222132000 +0000">
-		<title>Arirang Special Episode 198</title>
+		<title>Arirang Special Episode 195</title>
 		<desc>Arirang Special features a variety of unique and special programs produced by Arirang TV. These exciting programs will open your eyes to a new part of the world.</desc>
 	</programme>
 	<programme channel="5258" start="20261222132000 +0000" stop="20261222133000 +0000">
@@ -56989,39 +56989,43 @@
 		<desc>Arirang Special features a variety of unique and special programs produced by Arirang TV. These exciting programs will open your eyes to a new part of the world.</desc>
 	</programme>
 	<programme channel="5258" start="20261222133000 +0000" stop="20261222140000 +0000">
-		<title>Arirang Special Episode 37</title>
-		<desc>Arirang Special features a variety of unique and special programs produced by Arirang TV. These exciting programs will open your eyes to a new part of the world.</desc>
+		<title>Diplomat's Archive: Hidden Stories Episode 40</title>
+		<desc>As of April 2025, S. Korea has established diplomatic relations with a total of 194 countries. Among them are countries that have had ties and exchanges with Korea for hundreds of years. With such long-standing...</desc>
 	</programme>
 	<programme channel="5258" start="20261222140000 +0000" stop="20261222143000 +0000">
 		<title>Press Perspective Episode 2</title>
 		<desc>Press Perspective is a daily panel session with members of the press as well as pundits on issues of interest largely pertaining to South Korea.</desc>
 	</programme>
-	<programme channel="5258" start="20261222143000 +0000" stop="20261222150000 +0000">
-		<title>COP31: Turning Pledges to Progress</title>
-		<desc>COP31: Turning Pledges to Progress</desc>
+	<programme channel="5258" start="20261222143000 +0000" stop="20261222145000 +0000">
+		<title>The Grand Heritage K-ASMR Episode 20</title>
+		<desc>The Grand Heritage presents the historical value and hidden stories of Korea's world-famous cultural heritage in an aesthetic format helping our global viewers get a better understanding of Korea's cultural assets.</desc>
+	</programme>
+	<programme channel="5258" start="20261222145000 +0000" stop="20261222150000 +0000">
+		<title>Koreans Are Weird!? Episode 2</title>
+		<desc>Koreans Are Weird!?</desc>
 	</programme>
 	<programme channel="5258" start="20261222150000 +0000" stop="20261222153000 +0000">
 		<title>News Generation Episode 2</title>
 		<desc>NEWs Generation is Arirang TV's daily news program covering latest trends and current affairs affecting people in their twenties and thirties. It opens discussions with millennial and Gen Z panelists and experts who...</desc>
 	</programme>
 	<programme channel="5258" start="20261222153000 +0000" stop="20261222160000 +0000">
-		<title>Moo No Plan Episode 7</title>
+		<title>Moo No Plan Episode 12</title>
 		<desc>A no-rules, real-life food documentary that unfolds somewhere between No Plan and Jun Hyun-moo's Plan. The show explores local restaurants and hot spots recommended by neighborhood residents.</desc>
 	</programme>
 	<programme channel="5258" start="20261222160000 +0000" stop="20261222162000 +0000">
-		<title>K-Culture Minutes: K-People Episode 45</title>
+		<title>K-Culture Minutes: K-People Episode 46</title>
 		<desc>[K-CULTURE MINUTES] is a daily series of cultural programs designed to bring viewers closer to the everyday cultures of Korea.</desc>
 	</programme>
 	<programme channel="5258" start="20261222162000 +0000" stop="20261222163000 +0000">
-		<title>Exploring Korean Literature B Episode 12</title>
+		<title>Exploring Korean Literature B Episode 13</title>
 		<desc>There is a growing interest in Korean literature among readers from around the world and so we bring Korean classics to Korean modern literature to viewers in this special series under three themes.</desc>
 	</programme>
 	<programme channel="5258" start="20261222163000 +0000" stop="20261222170000 +0000">
-		<title>Countryside Escape Episode 4</title>
+		<title>Countryside Escape Episode 6</title>
 		<desc>A reality show that captures the growing trend of "chon-cance"—a countryside vacation enjoyed by foreigners living in cities across Korea. More than just a getaway, the show follows the group as they unwind, enjoy...</desc>
 	</programme>
 	<programme channel="5258" start="20261222170000 +0000" stop="20261222180000 +0000">
-		<title>Gugak: The Music of Korea Episode 152</title>
+		<title>Gugak: The Music of Korea Episode 153</title>
 		<desc>This programme aims to deliver traditional Korean music to you through high-quality performances.</desc>
 	</programme>
 	<programme channel="5258" start="20261222180000 +0000" stop="20261222183000 +0000">
@@ -57029,27 +57033,27 @@
 		<desc>Dive deeper into the heart of Korean culture with daily K-entertainment issues and AI culture news, K-culture in photos, as well as in-studio and overseas guests who connect Korea and the world through their unique...</desc>
 	</programme>
 	<programme channel="5258" start="20261222183000 +0000" stop="20261222190000 +0000">
-		<title>Arirang Special Episode 37</title>
-		<desc>Arirang Special features a variety of unique and special programs produced by Arirang TV. These exciting programs will open your eyes to a new part of the world.</desc>
+		<title>Diplomat's Archive: Hidden Stories Episode 40</title>
+		<desc>As of April 2025, S. Korea has established diplomatic relations with a total of 194 countries. Among them are countries that have had ties and exchanges with Korea for hundreds of years. With such long-standing...</desc>
 	</programme>
 	<programme channel="5258" start="20261222190000 +0000" stop="20261222193000 +0000">
 		<title>Within the Frame Episode 2</title>
 		<desc>Ranging from politics, economy, foreign policy and culture, "Within the Frame" is a daily in-depth analysis show, delving deeper into different topics every day. With a panel of experts, "Within the Frame" will...</desc>
 	</programme>
 	<programme channel="5258" start="20261222193000 +0000" stop="20261222195000 +0000">
-		<title>K-Culture Minutes: K-People Episode 50</title>
+		<title>K-Culture Minutes: K-People Episode 51</title>
 		<desc>[K-CULTURE MINUTES] is a daily series of cultural programs designed to bring viewers closer to the everyday cultures of Korea.</desc>
 	</programme>
 	<programme channel="5258" start="20261222195000 +0000" stop="20261222200000 +0000">
-		<title>Hello, K-Heritage Episode 2</title>
+		<title>Hello, K-Heritage Episode 7</title>
 		<desc>Hello, K-Heritage! A journey to discover the Korean heritage hidden in your favorite K-content. What stories lie behind those unforgettable scenes from our favorite Korean shows? From the streets where K-drama...</desc>
 	</programme>
 	<programme channel="5258" start="20261222200000 +0000" stop="20261222203000 +0000">
-		<title>COP31: Turning Pledges to Progress</title>
-		<desc>COP31: Turning Pledges to Progress</desc>
+		<title>Countryside Escape Episode 7</title>
+		<desc>A reality show that captures the growing trend of "chon-cance"—a countryside vacation enjoyed by foreigners living in cities across Korea. More than just a getaway, the show follows the group as they unwind, enjoy...</desc>
 	</programme>
 	<programme channel="5258" start="20261222203000 +0000" stop="20261222205000 +0000">
-		<title>Arirang Special Episode 203</title>
+		<title>Arirang Special Episode 206</title>
 		<desc>Arirang Special features a variety of unique and special programs produced by Arirang TV. These exciting programs will open your eyes to a new part of the world.</desc>
 	</programme>
 	<programme channel="5258" start="20261222205000 +0000" stop="20261222210000 +0000">
@@ -57057,39 +57061,39 @@
 		<desc>Arirang Special features a variety of unique and special programs produced by Arirang TV. These exciting programs will open your eyes to a new part of the world.</desc>
 	</programme>
 	<programme channel="5258" start="20261222210000 +0000" stop="20261222220000 +0000">
-		<title>Gugak: The Music of Korea Episode 152</title>
+		<title>Gugak: The Music of Korea Episode 153</title>
 		<desc>This programme aims to deliver traditional Korean music to you through high-quality performances.</desc>
 	</programme>
 	<programme channel="5258" start="20261222220000 +0000" stop="20261222223000 +0000">
-		<title>Premium Collection Episode 101</title>
+		<title>Premium Collection Episode 102</title>
 		<desc>60 minute documentary series comprising an eclectic selection of broad subjects.</desc>
 	</programme>
 	<programme channel="5258" start="20261222223000 +0000" stop="20261222225000 +0000">
-		<title>K-Arts Artists Episode 21</title>
+		<title>K-Arts Artists Episode 24</title>
 		<desc>Connecting Artists' Today and Tomorrow.We share the stories of artists moving toward the future, while capturing the vibrant essence of the arts through performances, exhibitions, education, and creation, and...</desc>
 	</programme>
 	<programme channel="5258" start="20261222225000 +0000" stop="20261222230000 +0000">
-		<title>Heritage Walks with Little Friend</title>
+		<title>Heritage Walks with Little Friend Episode 6</title>
 		<desc>A cultural heritage walk accompanied by Maltese Byeol-yi and Yorkshire Terrier Kka-mi. Produced to offer information including walk tips and precautions to those who intend to visit national heritage with their pets.</desc>
 	</programme>
 	<programme channel="5258" start="20261222230000 +0000" stop="20261222233000 +0000">
-		<title>Moo No Plan Episode 8</title>
+		<title>Moo No Plan Episode 13</title>
 		<desc>A no-rules, real-life food documentary that unfolds somewhere between No Plan and Jun Hyun-moo's Plan. The show explores local restaurants and hot spots recommended by neighborhood residents.</desc>
 	</programme>
 	<programme channel="5258" start="20261222233000 +0000" stop="20261222235000 +0000">
-		<title>K-Culture Minutes: K-Market Episode 7</title>
+		<title>K-Culture Minutes: K-Market Episode 8</title>
 		<desc>[K-CULTURE MINUTES] is a daily series of cultural programs designed to bring viewers closer to the everyday cultures of Korea.</desc>
 	</programme>
 	<programme channel="5258" start="20261222235000 +0000" stop="20261223000000 +0000">
-		<title>Hello, K-Heritage Episode 3</title>
+		<title>Hello, K-Heritage Episode 8</title>
 		<desc>Hello, K-Heritage! A journey to discover the Korean heritage hidden in your favorite K-content. What stories lie behind those unforgettable scenes from our favorite Korean shows? From the streets where K-drama...</desc>
 	</programme>
 	<programme channel="5258" start="20261223000000 +0000" stop="20261223003000 +0000">
-		<title>Arirang Special Episode 238</title>
+		<title>Arirang Special Episode 239</title>
 		<desc>Arirang Special features a variety of unique and special programs produced by Arirang TV. These exciting programs will open your eyes to a new part of the world.</desc>
 	</programme>
 	<programme channel="5258" start="20261223003000 +0000" stop="20261223010000 +0000">
-		<title>Countryside Escape Episode 3</title>
+		<title>Countryside Escape Episode 8</title>
 		<desc>A reality show that captures the growing trend of "chon-cance"—a countryside vacation enjoyed by foreigners living in cities across Korea. More than just a getaway, the show follows the group as they unwind, enjoy...</desc>
 	</programme>
 	<programme channel="5258" start="20261223010000 +0000" stop="20261223013000 +0000">
@@ -57109,15 +57113,15 @@
 		<desc>News program on Arirang TV.</desc>
 	</programme>
 	<programme channel="5258" start="20261223033000 +0000" stop="20261223040000 +0000">
-		<title>COP31: Turning Pledges to Progress</title>
-		<desc>COP31: Turning Pledges to Progress</desc>
+		<title>Arirang Special Episode 239</title>
+		<desc>Arirang Special features a variety of unique and special programs produced by Arirang TV. These exciting programs will open your eyes to a new part of the world.</desc>
 	</programme>
 	<programme channel="5258" start="20261223040000 +0000" stop="20261223043000 +0000">
-		<title>I'm Live Episode 449</title>
+		<title>I'm Live Episode 450</title>
 		<desc>[LIVE.ON], a live concert by Korean indie badns! you'll look forward to every day. Enjoy from the comfort of your home!</desc>
 	</programme>
 	<programme channel="5258" start="20261223043000 +0000" stop="20261223050000 +0000">
-		<title>K-Stage Pan Episode 189</title>
+		<title>K-Stage Pan Episode 190</title>
 		<desc>Showcasing Korean music played in various styles, and the history of Gugak music.</desc>
 	</programme>
 	<programme channel="5258" start="20261223050000 +0000" stop="20261223053000 +0000">
@@ -57129,27 +57133,27 @@
 		<desc>NEWs Generation is Arirang TV's daily news program covering latest trends and current affairs affecting people in their twenties and thirties. It opens discussions with millennial and Gen Z panelists and experts who...</desc>
 	</programme>
 	<programme channel="5258" start="20261223060000 +0000" stop="20261223063000 +0000">
-		<title>Moo No Plan Episode 8</title>
+		<title>Moo No Plan Episode 13</title>
 		<desc>A no-rules, real-life food documentary that unfolds somewhere between No Plan and Jun Hyun-moo's Plan. The show explores local restaurants and hot spots recommended by neighborhood residents.</desc>
 	</programme>
 	<programme channel="5258" start="20261223063000 +0000" stop="20261223065000 +0000">
-		<title>K-Culture Minutes: K-Market Episode 7</title>
+		<title>K-Culture Minutes: K-Market Episode 8</title>
 		<desc>[K-CULTURE MINUTES] is a daily series of cultural programs designed to bring viewers closer to the everyday cultures of Korea.</desc>
 	</programme>
 	<programme channel="5258" start="20261223065000 +0000" stop="20261223070000 +0000">
-		<title>Hello, K-Heritage Episode 3</title>
+		<title>Hello, K-Heritage Episode 8</title>
 		<desc>Hello, K-Heritage! A journey to discover the Korean heritage hidden in your favorite K-content. What stories lie behind those unforgettable scenes from our favorite Korean shows? From the streets where K-drama...</desc>
 	</programme>
 	<programme channel="5258" start="20261223070000 +0000" stop="20261223072000 +0000">
-		<title>Arirang Special Episode 199</title>
+		<title>Arirang Special Episode 196</title>
 		<desc>Arirang Special features a variety of unique and special programs produced by Arirang TV. These exciting programs will open your eyes to a new part of the world.</desc>
 	</programme>
 	<programme channel="5258" start="20261223072000 +0000" stop="20261223073000 +0000">
-		<title>Arirang Special Episode 16</title>
-		<desc>Arirang Special features a variety of unique and special programs produced by Arirang TV. These exciting programs will open your eyes to a new part of the world.</desc>
+		<title>Koreans Are Weird!? Episode 3</title>
+		<desc>Koreans Are Weird!?</desc>
 	</programme>
 	<programme channel="5258" start="20261223073000 +0000" stop="20261223080000 +0000">
-		<title>Arirang Special Episode 238</title>
+		<title>Arirang Special Episode 239</title>
 		<desc>Arirang Special features a variety of unique and special programs produced by Arirang TV. These exciting programs will open your eyes to a new part of the world.</desc>
 	</programme>
 	<programme channel="5258" start="20261223080000 +0000" stop="20261223083000 +0000">
@@ -57161,19 +57165,19 @@
 		<desc>Press Perspective is a daily panel session with members of the press as well as pundits on issues of interest largely pertaining to South Korea.</desc>
 	</programme>
 	<programme channel="5258" start="20261223090000 +0000" stop="20261223093000 +0000">
-		<title>I'm Live Episode 449</title>
+		<title>I'm Live Episode 450</title>
 		<desc>[LIVE.ON], a live concert by Korean indie badns! you'll look forward to every day. Enjoy from the comfort of your home!</desc>
 	</programme>
 	<programme channel="5258" start="20261223093000 +0000" stop="20261223100000 +0000">
-		<title>COP31: Turning Pledges to Progress</title>
-		<desc>COP31: Turning Pledges to Progress</desc>
+		<title>K-Stage Pan Episode 190</title>
+		<desc>Showcasing Korean music played in various styles, and the history of Gugak music.</desc>
 	</programme>
 	<programme channel="5258" start="20261223100000 +0000" stop="20261223103000 +0000">
-		<title>Premium Collection Episode 101</title>
+		<title>Premium Collection Episode 102</title>
 		<desc>60 minute documentary series comprising an eclectic selection of broad subjects.</desc>
 	</programme>
 	<programme channel="5258" start="20261223103000 +0000" stop="20261223110000 +0000">
-		<title>Countryside Escape Episode 3</title>
+		<title>Countryside Escape Episode 8</title>
 		<desc>A reality show that captures the growing trend of "chon-cance"—a countryside vacation enjoyed by foreigners living in cities across Korea. More than just a getaway, the show follows the group as they unwind, enjoy...</desc>
 	</programme>
 	<programme channel="5258" start="20261223110000 +0000" stop="20261223113000 +0000">
@@ -57189,15 +57193,15 @@
 		<desc>Dive deeper into the heart of Korean culture with daily K-entertainment issues and AI culture news, K-culture in photos, as well as in-studio and overseas guests who connect Korea and the world through their unique...</desc>
 	</programme>
 	<programme channel="5258" start="20261223123000 +0000" stop="20261223125000 +0000">
-		<title>K-Culture Minutes: K-Market Episode 7</title>
+		<title>K-Culture Minutes: K-Market Episode 8</title>
 		<desc>[K-CULTURE MINUTES] is a daily series of cultural programs designed to bring viewers closer to the everyday cultures of Korea.</desc>
 	</programme>
 	<programme channel="5258" start="20261223125000 +0000" stop="20261223130000 +0000">
-		<title>Hello, K-Heritage Episode 3</title>
+		<title>Hello, K-Heritage Episode 8</title>
 		<desc>Hello, K-Heritage! A journey to discover the Korean heritage hidden in your favorite K-content. What stories lie behind those unforgettable scenes from our favorite Korean shows? From the streets where K-drama...</desc>
 	</programme>
 	<programme channel="5258" start="20261223130000 +0000" stop="20261223132000 +0000">
-		<title>Arirang Special Episode 199</title>
+		<title>Arirang Special Episode 196</title>
 		<desc>Arirang Special features a variety of unique and special programs produced by Arirang TV. These exciting programs will open your eyes to a new part of the world.</desc>
 	</programme>
 	<programme channel="5258" start="20261223132000 +0000" stop="20261223133000 +0000">
@@ -57205,7 +57209,7 @@
 		<desc>Arirang Special features a variety of unique and special programs produced by Arirang TV. These exciting programs will open your eyes to a new part of the world.</desc>
 	</programme>
 	<programme channel="5258" start="20261223133000 +0000" stop="20261223140000 +0000">
-		<title>Arirang Special Episode 238</title>
+		<title>Arirang Special Episode 239</title>
 		<desc>Arirang Special features a variety of unique and special programs produced by Arirang TV. These exciting programs will open your eyes to a new part of the world.</desc>
 	</programme>
 	<programme channel="5258" start="20261223140000 +0000" stop="20261223143000 +0000">
@@ -57213,12 +57217,12 @@
 		<desc>Press Perspective is a daily panel session with members of the press as well as pundits on issues of interest largely pertaining to South Korea.</desc>
 	</programme>
 	<programme channel="5258" start="20261223143000 +0000" stop="20261223145000 +0000">
-		<title>Arirang Special Episode 203</title>
+		<title>Arirang Special Episode 206</title>
 		<desc>Arirang Special features a variety of unique and special programs produced by Arirang TV. These exciting programs will open your eyes to a new part of the world.</desc>
 	</programme>
 	<programme channel="5258" start="20261223145000 +0000" stop="20261223150000 +0000">
-		<title>The Grand Heritage Episode 177</title>
-		<desc>The Grand Heritage presents the historical value and hidden stories of Korea's world-famous cultural heritage in an aesthetic format helping our global viewers get a better understanding of Korea's cultural assets.</desc>
+		<title>Koreans Are Weird!? Episode 3</title>
+		<desc>Koreans Are Weird!?</desc>
 	</programme>
 	<programme channel="5258" start="20261223150000 +0000" stop="20261223153000 +0000">
 		<title>News Generation Episode 3</title>
@@ -69758,7 +69762,7 @@ Memorable Classic Songs is a new music programs hosted by Chen Guo</desc>
 		<desc>《东张西望》星期一至日，紧贴追踪社会大事、趣闻逸事，并报导娱乐圈最新动态、艺人消息，以及剧集宣传和花絮。「今日突发」环节为大家追踪即日热门新闻；专题环节，深入探讨大众关心的时事、社会及民生问题，并访问相关的专家。</desc>
 	</programme>
 	<programme channel="5511" start="20261219043000 +0000" stop="20261219050000 +0000">
-		<title>美食新闻报道 / Gourmet Express Episode 201</title>
+		<title>美食新闻报道 / Gourmet Express Episode 202</title>
 		<desc>香港汇聚环球美食，特色佳肴、贴地料理受到识饮识食之人的密切关注！黄婉曼、蔡雪莹、倪嘉雯、黄嘉雯、廖慧仪、伍倩彤等美食主播、主持，紧贴最新饮食情报与优惠，深入了解滋味背后的故事。从不同平台网罗超人气食店的情报，主持亲自出动排队、试食，带来真实食评。不设堂食的外卖小店亦深受追捧，有何必吃之选？经营食店难免尝尽甜酸苦辣，摄制队追踪主理人忙碌的一天，从搜购食材、准备材料到开档做生意，揭开「故事味缘」。</desc>
 	</programme>
 	<programme channel="5511" start="20261219050000 +0000" stop="20261219053000 +0000">
@@ -69785,9 +69789,13 @@ Memorable Classic Songs is a new music programs hosted by Chen Guo</desc>
 		<title>弊家伙! 有嘢唔见咗！ / Something's Missing Episode 5</title>
 		<desc>AI功能越来越强大，如果画面中的关键细节被AI悄然抹走，大家是可凭记忆找回缺失的部分，还是集体陷入「脑雾」状态？陈展鹏率领甄敏芳、林智乐，一起主持问答游戏节目《弊家伙！有嘢唔见咗！》，每集邀请两队星级艺人斗智较量，争夺奖金。节目中，AI化身「记忆擦胶」，篡改大众熟悉的神剧、经典音乐、地标场景等，队员要凭记忆寻回被抹走的真相。经过四个回合的脑力激战，累积分数较高的队伍将可挑战赢取Jackpot大奖！</desc>
 	</programme>
-	<programme channel="5511" start="20261219083000 +0000" stop="20261219093000 +0000">
+	<programme channel="5511" start="20261219083000 +0000" stop="20261219091500 +0000">
 		<title>美食新闻周报 / Gourmet Express Weekly Episode 48</title>
 		<desc> 香港汇聚环球美食！黄嘉雯、倪嘉雯、伍倩彤等美食主播、主持，紧贴最新美食潮流，从不同平台网罗超「人气」餐厅消息，主持亲自试食，带来真实食评；发掘各区「扫街」名物，又相约居港多年外籍人士，到访经他们认证的家乡风味食肆；名厨、食评家亦会带路「搵食」，带来专业推介。节目精选《美食新闻报道》介绍的多间「人气」餐厅，力推当中招牌美食，并会速递美食优惠，让观众实时掌握最滋味、抵食的饮食情报。</desc>
+	</programme>
+	<programme channel="5511" start="20261219091500 +0000" stop="20261219093000 +0000">
+		<title>娱乐头条 / EXTRA Episode 891</title>
+		<desc>每晚紧贴香港娱乐圈的消息，以至世界各地的影视娱乐新闻，报导艺人最新动态、剧集和电影宣传、演唱会精华、颁奖礼盛况等，甚至远赴外地采访娱乐盛事、追踪各地影星，专访观众熟悉的歌、影、视红人，让大家瞬间掌握影视娱乐圈的动态和最新消息。</desc>
 	</programme>
 	<programme channel="5511" start="20261219093000 +0000" stop="20261219100000 +0000">
 		<title>周六聊Teen谷 / ChatSAT Episode 49</title>
@@ -69863,9 +69871,13 @@ F4坐镇特色农场？原来是黑鼻羊、加洛威角、白臀鹿等四款人
 		<title>大同之路 / The Road To Great Harmony</title>
 		<desc>大同之路 / The Road To Great Harmony</desc>
 	</programme>
-	<programme channel="5511" start="20261219180000 +0000" stop="20261219190000 +0000">
+	<programme channel="5511" start="20261219180000 +0000" stop="20261219183500 +0000">
 		<title>J Music / J Music 2026 Episode 44</title>
 		<desc>《J Music》致力打造高质音乐平台，一众歌手有展示音乐实力的机会之余，也可让乐迷更深入了解歌手的音乐故事。节目邀请「人气」歌手担任嘉宾，由嘉宾亲自挑选其喜欢的新旧作品，并即场演唱，分享喜爱曲目。而一些乐坛新面孔亦会亮相，透过互动交流，展现音乐潜力。此外，每集紧贴「劲歌金榜」最新形势，送上歌曲MV外，还会带来不同歌手、创作人或制作人的访问，跟观众畅谈作品，以至音乐业界的人和事。</desc>
+	</programme>
+	<programme channel="5511" start="20261219183500 +0000" stop="20261219190000 +0000">
+		<title>「雄」才论香港 / The Elites Talk Episode 3</title>
+		<desc>在一连四集的访谈节目《「雄」才论香港》中，长实集团执行董事赵国雄请来多位政策制定者和行业精英，分析香港在吸引家族办公室投资和培育国际人才两大范畴的优势。赵国雄与嘉宾分析香港凭借投资市场的多元化产品组合、税务简便、以及「一国两制」等有利条件，吸引了大量家族办公室落户。至于培育国际人才方面，赵国雄与嘉宾探讨香港国际化多元的优势，对拓阔孩子视野的好处，加上北都大学城概念，定必令香港成为国际教育枢纽。</desc>
 	</programme>
 	<programme channel="5511" start="20261219190000 +0000" stop="20261219193000 +0000">
 		<title>东张西望 / Scoop 2026 Episode 352</title>
@@ -69965,11 +69977,15 @@ F4坐镇特色农场？原来是黑鼻羊、加洛威角、白臀鹿等四款人
 
 野火节是当地传统庆典，两主持一尝模拟婚礼美食、试玩纸飞机比赛、DIY海女御守，还化身「火炬手」投入许愿巡游，体验不一样文化。</desc>
 	</programme>
-	<programme channel="5511" start="20261220080000 +0000" stop="20261220090000 +0000">
+	<programme channel="5511" start="20261220080000 +0000" stop="20261220084000 +0000">
 		<title>J Music / J Music 2026 Episode 44</title>
 		<desc>《J Music》致力打造高质音乐平台，一众歌手有展示音乐实力的机会之余，也可让乐迷更深入了解歌手的音乐故事。节目邀请「人气」歌手担任嘉宾，由嘉宾亲自挑选其喜欢的新旧作品，并即场演唱，分享喜爱曲目。而一些乐坛新面孔亦会亮相，透过互动交流，展现音乐潜力。此外，每集紧贴「劲歌金榜」最新形势，送上歌曲MV外，还会带来不同歌手、创作人或制作人的访问，跟观众畅谈作品，以至音乐业界的人和事。</desc>
 	</programme>
-	<programme channel="5511" start="20261220090000 +0000" stop="20261220093000 +0000">
+	<programme channel="5511" start="20261220084000 +0000" stop="20261220090500 +0000">
+		<title>「雄」才论香港 / The Elites Talk Episode 3</title>
+		<desc>在一连四集的访谈节目《「雄」才论香港》中，长实集团执行董事赵国雄请来多位政策制定者和行业精英，分析香港在吸引家族办公室投资和培育国际人才两大范畴的优势。赵国雄与嘉宾分析香港凭借投资市场的多元化产品组合、税务简便、以及「一国两制」等有利条件，吸引了大量家族办公室落户。至于培育国际人才方面，赵国雄与嘉宾探讨香港国际化多元的优势，对拓阔孩子视野的好处，加上北都大学城概念，定必令香港成为国际教育枢纽。</desc>
+	</programme>
+	<programme channel="5511" start="20261220090500 +0000" stop="20261220093000 +0000">
 		<title>新闻掏宝 / News Treasury 2026 Episode 47</title>
 		<desc>常言道：「今日新闻，明日历史」。每天那么多新闻，大家可能来不及消化，更遑论回望历史。历史就是一个大宝库，少看历史和小看历史，很容易「走宝」。新节目《新闻掏宝》带大家在宝库「掏」新闻宝藏，除了昔日特辑、直播和系列报导，还有从未曝光的珍贵片段，观众有机会重温李小龙出殡、宝生银行劫案、四人帮审讯、英女王访港、的士罢驶、中英签订联合声明、戴卓尔夫人专访、越南难民、尤德逝世、彭定康抵港、启德机场关闭、邓小平逝世、九七回归大典、华航香港空难和沙士记者会。</desc>
 	</programme>
@@ -70226,7 +70242,7 @@ F4坐镇特色农场？原来是黑鼻羊、加洛威角、白臀鹿等四款人
 		<desc>《东张西望》星期一至日，紧贴追踪社会大事、趣闻逸事，并报导娱乐圈最新动态、艺人消息，以及剧集宣传和花絮。「今日突发」环节为大家追踪即日热门新闻；专题环节，深入探讨大众关心的时事、社会及民生问题，并访问相关的专家。</desc>
 	</programme>
 	<programme channel="5511" start="20261221230000 +0000" stop="20261222000000 +0000">
-		<title>香港早晨 及 世界观 / Good Morning Hong Kong and Global View Episode 583</title>
+		<title>香港早晨 及 世界观 / Good Morning Hong Kong and Global View Episode 584</title>
 		<desc>报导香港、两岸及国际重要新闻。</desc>
 	</programme>
 	<programme channel="5511" start="20261222000000 +0000" stop="20261222010000 +0000">
@@ -71327,8 +71343,8 @@ F4坐镇特色农场？原来是黑鼻羊、加洛威角、白臀鹿等四款人
 		<desc>了解本日最重要新闻</desc>
 	</programme>
 	<programme channel="6516" start="20261219130000 +0000" stop="20261219140000 +0000">
-		<title>九点热话题 / 2100 HOT TOPICS</title>
-		<desc>带您关注台湾与全球的新闻焦点</desc>
+		<title>TVBS娱乐头条 / TVBS ENTERTAINMENT HEADLINES</title>
+		<desc>了解最新的娱乐新闻与艺人动态。</desc>
 	</programme>
 	<programme channel="6516" start="20261219140000 +0000" stop="20261219150000 +0000">
 		<title>十点不一样 / NEWS NIGHT</title>
@@ -71343,8 +71359,8 @@ F4坐镇特色农场？原来是黑鼻羊、加洛威角、白臀鹿等四款人
 		<desc>收看TVBS News，掌握实时新闻动态</desc>
 	</programme>
 	<programme channel="6516" start="20261219170000 +0000" stop="20261219180000 +0000">
-		<title>十点不一样 / NEWS NIGHT</title>
-		<desc>TVBS News带您全面了解国际新知，与全球接轨</desc>
+		<title>TVBS娱乐头条 / TVBS ENTERTAINMENT HEADLINES</title>
+		<desc>了解最新的娱乐新闻与艺人动态。</desc>
 	</programme>
 	<programme channel="6516" start="20261219180000 +0000" stop="20261219190000 +0000">
 		<title>新闻夜视界 / LATE NIGHT VISION</title>
@@ -71355,8 +71371,8 @@ F4坐镇特色农场？原来是黑鼻羊、加洛威角、白臀鹿等四款人
 		<desc>收看TVBS News，掌握实时新闻动态</desc>
 	</programme>
 	<programme channel="6516" start="20261219200000 +0000" stop="20261219210000 +0000">
-		<title>九点热话题 / 2100 HOT TOPICS</title>
-		<desc>带您关注台湾与全球的新闻焦点</desc>
+		<title>TVBS娱乐头条 / TVBS ENTERTAINMENT HEADLINES</title>
+		<desc>了解最新的娱乐新闻与艺人动态。</desc>
 	</programme>
 	<programme channel="6516" start="20261219210000 +0000" stop="20261219220000 +0000">
 		<title>十点不一样 / NEWS NIGHT</title>
@@ -99251,848 +99267,788 @@ F4坐镇特色农场？原来是黑鼻羊、加洛威角、白臀鹿等四款人
 		<desc>Neeti's life takes a dramatic turn after heartbreak and a traumatic incident. Entering a powerful political family, she faces hidden challenges, complex relationships, and a fight to rebuild her life.</desc>
 	</programme>
 	<programme channel="5654" start="20261216160000 +0000" stop="20261216170000 +0000">
-		<title>Savdhaan India - Nayaa Season Episode 60</title>
-		<desc>Savdhaan India returns with a new thrilling season of modern day crime showcasing upgraded criminals who are using all the tricks of trade, technology and otherwise.</desc>
+		<title>Savdhaan India - India Fights Back Episode 1496</title>
+		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261216170000 +0000" stop="20261216180000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1160</title>
+		<title>Savdhaan India - India Fights Back Episode 829</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261216180000 +0000" stop="20261216190000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1161</title>
+		<title>Savdhaan India - India Fights Back Episode 1541</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261216190000 +0000" stop="20261216200000 +0000">
-		<title>Savdhaan India - Nayaa Season Episode 61</title>
-		<desc>Savdhaan India returns with a new thrilling season of modern day crime showcasing upgraded criminals who are using all the tricks of trade, technology and otherwise.</desc>
-	</programme>
-	<programme channel="5654" start="20261216200000 +0000" stop="20261216210000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1162</title>
+		<title>Savdhaan India - India Fights Back Episode 1589</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
+	<programme channel="5654" start="20261216200000 +0000" stop="20261216210000 +0000">
+		<title>Savdhaan India - Naya Adhyay Episode 288</title>
+		<desc>The host provides an in-depth analysis of some of the most shocking real-life crime stories in India and sheds light on how the victims fought back for justice.</desc>
+	</programme>
 	<programme channel="5654" start="20261216210000 +0000" stop="20261216220000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1162</title>
+		<title>Savdhaan India - India Fights Back Episode 2333</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261216220000 +0000" stop="20261216230000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1162</title>
+		<title>Savdhaan India - India Fights Back Episode 1541</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261216230000 +0000" stop="20261217000000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1163</title>
+		<title>Savdhaan India - India Fights Back Episode 1923</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261217000000 +0000" stop="20261217010000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1164</title>
+		<title>Savdhaan India - India Fights Back Episode 158</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261217010000 +0000" stop="20261217013000 +0000">
-		<title>May I Come In Madam Episode 14</title>
+		<title>May I Come In Madam Episode 20</title>
 		<desc>A rib-tickling comedy show about how Sajan tackles and overcomes everyday situations and balances life between home and work.</desc>
 	</programme>
 	<programme channel="5654" start="20261217013000 +0000" stop="20261217020000 +0000">
-		<title>Ye Hai Mohabbatein Episode 420</title>
+		<title>Ye Hai Mohabbatein Episode 407</title>
 		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
 	</programme>
 	<programme channel="5654" start="20261217020000 +0000" stop="20261217023000 +0000">
-		<title>Ye Hai Mohabbatein Episode 420</title>
+		<title>Ye Hai Mohabbatein Episode 408</title>
 		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
 	</programme>
 	<programme channel="5654" start="20261217023000 +0000" stop="20261217033000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1164</title>
+		<title>Savdhaan India - India Fights Back Episode 543</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261217033000 +0000" stop="20261217043000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1165</title>
+		<title>Savdhaan India - India Fights Back Episode 639</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261217043000 +0000" stop="20261217053000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1166</title>
+		<title>Savdhaan India - India Fights Back Episode 158</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261217053000 +0000" stop="20261217060000 +0000">
-		<title>May I Come In Madam Episode 14</title>
+		<title>May I Come In Madam Episode 20</title>
 		<desc>A rib-tickling comedy show about how Sajan tackles and overcomes everyday situations and balances life between home and work.</desc>
 	</programme>
-	<programme channel="5654" start="20261217060000 +0000" stop="20261217063000 +0000">
-		<title>Ye Hai Mohabbatein Episode 420</title>
-		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
-	</programme>
-	<programme channel="5654" start="20261217063000 +0000" stop="20261217070000 +0000">
-		<title>Ye Hai Mohabbatein Episode 420</title>
-		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
+	<programme channel="5654" start="20261217060000 +0000" stop="20261217070000 +0000">
+		<title>Mahabharat: Ek Dharmayudh S02 Episode 14</title>
+		<desc>Surviving the deadly palace fire, the Pandavas navigate dark forests, battle fierce demons, and forge powerful new alliances under Krishna's wise guidance to reclaim their destiny.</desc>
 	</programme>
 	<programme channel="5654" start="20261217070000 +0000" stop="20261217080000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1167</title>
-		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
+		<title>Savdhaan India - Naya Adhyay Episode 127</title>
+		<desc>The host provides an in-depth analysis of some of the most shocking real-life crime stories in India and sheds light on how the victims fought back for justice.</desc>
 	</programme>
 	<programme channel="5654" start="20261217080000 +0000" stop="20261217090000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1168</title>
+		<title>Savdhaan India - India Fights Back Episode 543</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
-	<programme channel="5654" start="20261217090000 +0000" stop="20261217100000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1169</title>
-		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
+	<programme channel="5654" start="20261217090000 +0000" stop="20261217093000 +0000">
+		<title>Ye Hai Mohabbatein Episode 407</title>
+		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
+	</programme>
+	<programme channel="5654" start="20261217093000 +0000" stop="20261217100000 +0000">
+		<title>Ye Hai Mohabbatein Episode 408</title>
+		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
 	</programme>
 	<programme channel="5654" start="20261217100000 +0000" stop="20261217103000 +0000">
-		<title>May I Come In Madam Episode 14</title>
+		<title>May I Come In Madam Episode 20</title>
 		<desc>A rib-tickling comedy show about how Sajan tackles and overcomes everyday situations and balances life between home and work.</desc>
 	</programme>
 	<programme channel="5654" start="20261217103000 +0000" stop="20261217113000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1169</title>
+		<title>Savdhaan India - India Fights Back Episode 639</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
-	<programme channel="5654" start="20261217113000 +0000" stop="20261217120000 +0000">
-		<title>Ye Hai Mohabbatein Episode 420</title>
-		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
-	</programme>
-	<programme channel="5654" start="20261217120000 +0000" stop="20261217123000 +0000">
-		<title>Ye Hai Mohabbatein Episode 420</title>
-		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
+	<programme channel="5654" start="20261217113000 +0000" stop="20261217123000 +0000">
+		<title>Savdhaan India - India Fights Back Episode 58</title>
+		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261217123000 +0000" stop="20261217133000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1169</title>
+		<title>Savdhaan India - India Fights Back Episode 543</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
-	<programme channel="5654" start="20261217133000 +0000" stop="20261217143000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1170</title>
-		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
+	<programme channel="5654" start="20261217133000 +0000" stop="20261217140000 +0000">
+		<title>Ye Hai Mohabbatein Episode 409</title>
+		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
+	</programme>
+	<programme channel="5654" start="20261217140000 +0000" stop="20261217143000 +0000">
+		<title>Ye Hai Mohabbatein Episode 410</title>
+		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
 	</programme>
 	<programme channel="5654" start="20261217143000 +0000" stop="20261217150000 +0000">
-		<title>May I Come In Madam Episode 15</title>
+		<title>May I Come In Madam Episode 21</title>
 		<desc>A rib-tickling comedy show about how Sajan tackles and overcomes everyday situations and balances life between home and work.</desc>
 	</programme>
-	<programme channel="5654" start="20261217150000 +0000" stop="20261217153000 +0000">
-		<title>Ye Hai Mohabbatein Episode 421</title>
-		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
-	</programme>
-	<programme channel="5654" start="20261217153000 +0000" stop="20261217160000 +0000">
-		<title>Ye Hai Mohabbatein Episode 422</title>
-		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
+	<programme channel="5654" start="20261217150000 +0000" stop="20261217160000 +0000">
+		<title>Mahabharat: Ek Dharmayudh S02 Episode 15</title>
+		<desc>Surviving the deadly palace fire, the Pandavas navigate dark forests, battle fierce demons, and forge powerful new alliances under Krishna's wise guidance to reclaim their destiny.</desc>
 	</programme>
 	<programme channel="5654" start="20261217160000 +0000" stop="20261217170000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1170</title>
+		<title>Savdhaan India - India Fights Back Episode 1426</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261217170000 +0000" stop="20261217180000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1171</title>
-		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
+		<title>Savdhaan India - Naya Adhyay Episode 128</title>
+		<desc>The host provides an in-depth analysis of some of the most shocking real-life crime stories in India and sheds light on how the victims fought back for justice.</desc>
 	</programme>
 	<programme channel="5654" start="20261217180000 +0000" stop="20261217190000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1172</title>
+		<title>Savdhaan India - India Fights Back Episode 543</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261217190000 +0000" stop="20261217200000 +0000">
-		<title>Savdhaan India - Nayaa Season Episode 62</title>
-		<desc>Savdhaan India returns with a new thrilling season of modern day crime showcasing upgraded criminals who are using all the tricks of trade, technology and otherwise.</desc>
+		<title>Savdhaan India - Naya Adhyay Episode 253</title>
+		<desc>The host provides an in-depth analysis of some of the most shocking real-life crime stories in India and sheds light on how the victims fought back for justice.</desc>
 	</programme>
 	<programme channel="5654" start="20261217200000 +0000" stop="20261217210000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1173</title>
+		<title>Savdhaan India - India Fights Back Episode 158</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261217210000 +0000" stop="20261217220000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1173</title>
-		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
+		<title>Savdhaan India - Naya Adhyay Episode 127</title>
+		<desc>The host provides an in-depth analysis of some of the most shocking real-life crime stories in India and sheds light on how the victims fought back for justice.</desc>
 	</programme>
 	<programme channel="5654" start="20261217220000 +0000" stop="20261217230000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1173</title>
+		<title>Savdhaan India - India Fights Back Episode 543</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261217230000 +0000" stop="20261218000000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1174</title>
+		<title>Savdhaan India - India Fights Back Episode 639</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261218000000 +0000" stop="20261218010000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1175</title>
+		<title>Savdhaan India - India Fights Back Episode 58</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261218010000 +0000" stop="20261218013000 +0000">
-		<title>May I Come In Madam Episode 15</title>
+		<title>May I Come In Madam Episode 21</title>
 		<desc>A rib-tickling comedy show about how Sajan tackles and overcomes everyday situations and balances life between home and work.</desc>
 	</programme>
 	<programme channel="5654" start="20261218013000 +0000" stop="20261218020000 +0000">
-		<title>Ye Hai Mohabbatein Episode 422</title>
+		<title>Ye Hai Mohabbatein Episode 409</title>
 		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
 	</programme>
 	<programme channel="5654" start="20261218020000 +0000" stop="20261218023000 +0000">
-		<title>Ye Hai Mohabbatein Episode 422</title>
+		<title>Ye Hai Mohabbatein Episode 410</title>
 		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
 	</programme>
 	<programme channel="5654" start="20261218023000 +0000" stop="20261218033000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1175</title>
-		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
+		<title>Savdhaan India - Naya Adhyay Episode 216</title>
+		<desc>The host provides an in-depth analysis of some of the most shocking real-life crime stories in India and sheds light on how the victims fought back for justice.</desc>
 	</programme>
 	<programme channel="5654" start="20261218033000 +0000" stop="20261218043000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1176</title>
+		<title>Savdhaan India - India Fights Back Episode 775</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261218043000 +0000" stop="20261218053000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1177</title>
+		<title>Savdhaan India - India Fights Back Episode 58</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261218053000 +0000" stop="20261218060000 +0000">
-		<title>May I Come In Madam Episode 15</title>
+		<title>May I Come In Madam Episode 21</title>
 		<desc>A rib-tickling comedy show about how Sajan tackles and overcomes everyday situations and balances life between home and work.</desc>
 	</programme>
-	<programme channel="5654" start="20261218060000 +0000" stop="20261218063000 +0000">
-		<title>Ye Hai Mohabbatein Episode 422</title>
-		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
-	</programme>
-	<programme channel="5654" start="20261218063000 +0000" stop="20261218070000 +0000">
-		<title>Ye Hai Mohabbatein Episode 422</title>
-		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
+	<programme channel="5654" start="20261218060000 +0000" stop="20261218070000 +0000">
+		<title>Mahabharat: Ek Dharmayudh S02 Episode 15</title>
+		<desc>Surviving the deadly palace fire, the Pandavas navigate dark forests, battle fierce demons, and forge powerful new alliances under Krishna's wise guidance to reclaim their destiny.</desc>
 	</programme>
 	<programme channel="5654" start="20261218070000 +0000" stop="20261218080000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1178</title>
+		<title>Savdhaan India - India Fights Back Episode 666</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261218080000 +0000" stop="20261218090000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1179</title>
-		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
+		<title>Savdhaan India - Naya Adhyay Episode 216</title>
+		<desc>The host provides an in-depth analysis of some of the most shocking real-life crime stories in India and sheds light on how the victims fought back for justice.</desc>
 	</programme>
-	<programme channel="5654" start="20261218090000 +0000" stop="20261218100000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1180</title>
-		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
+	<programme channel="5654" start="20261218090000 +0000" stop="20261218093000 +0000">
+		<title>Ye Hai Mohabbatein Episode 409</title>
+		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
+	</programme>
+	<programme channel="5654" start="20261218093000 +0000" stop="20261218100000 +0000">
+		<title>Ye Hai Mohabbatein Episode 410</title>
+		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
 	</programme>
 	<programme channel="5654" start="20261218100000 +0000" stop="20261218103000 +0000">
-		<title>May I Come In Madam Episode 15</title>
+		<title>May I Come In Madam Episode 21</title>
 		<desc>A rib-tickling comedy show about how Sajan tackles and overcomes everyday situations and balances life between home and work.</desc>
 	</programme>
 	<programme channel="5654" start="20261218103000 +0000" stop="20261218113000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1180</title>
+		<title>Savdhaan India - India Fights Back Episode 775</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
-	<programme channel="5654" start="20261218113000 +0000" stop="20261218120000 +0000">
-		<title>Ye Hai Mohabbatein Episode 422</title>
-		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
-	</programme>
-	<programme channel="5654" start="20261218120000 +0000" stop="20261218123000 +0000">
-		<title>Ye Hai Mohabbatein Episode 422</title>
-		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
+	<programme channel="5654" start="20261218113000 +0000" stop="20261218123000 +0000">
+		<title>Savdhaan India - India Fights Back Episode 1250</title>
+		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261218123000 +0000" stop="20261218133000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1180</title>
-		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
+		<title>Savdhaan India - Naya Adhyay Episode 216</title>
+		<desc>The host provides an in-depth analysis of some of the most shocking real-life crime stories in India and sheds light on how the victims fought back for justice.</desc>
 	</programme>
-	<programme channel="5654" start="20261218133000 +0000" stop="20261218143000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1181</title>
-		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
+	<programme channel="5654" start="20261218133000 +0000" stop="20261218140000 +0000">
+		<title>Ye Hai Mohabbatein Episode 411</title>
+		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
+	</programme>
+	<programme channel="5654" start="20261218140000 +0000" stop="20261218143000 +0000">
+		<title>Ye Hai Mohabbatein Episode 412</title>
+		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
 	</programme>
 	<programme channel="5654" start="20261218143000 +0000" stop="20261218150000 +0000">
-		<title>May I Come In Madam Episode 16</title>
+		<title>May I Come In Madam Episode 22</title>
 		<desc>A rib-tickling comedy show about how Sajan tackles and overcomes everyday situations and balances life between home and work.</desc>
 	</programme>
-	<programme channel="5654" start="20261218150000 +0000" stop="20261218153000 +0000">
-		<title>Ye Hai Mohabbatein Episode 423</title>
-		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
-	</programme>
-	<programme channel="5654" start="20261218153000 +0000" stop="20261218160000 +0000">
-		<title>Ye Hai Mohabbatein Episode 424</title>
-		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
+	<programme channel="5654" start="20261218150000 +0000" stop="20261218160000 +0000">
+		<title>Mahabharat: Ek Dharmayudh S02 Episode 16</title>
+		<desc>Surviving the deadly palace fire, the Pandavas navigate dark forests, battle fierce demons, and forge powerful new alliances under Krishna's wise guidance to reclaim their destiny.</desc>
 	</programme>
 	<programme channel="5654" start="20261218160000 +0000" stop="20261218170000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1181</title>
+		<title>Savdhaan India - India Fights Back Episode 1570</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261218170000 +0000" stop="20261218180000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1182</title>
+		<title>Savdhaan India - India Fights Back Episode 1367</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261218180000 +0000" stop="20261218190000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1183</title>
-		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
+		<title>Savdhaan India - Naya Adhyay Episode 216</title>
+		<desc>The host provides an in-depth analysis of some of the most shocking real-life crime stories in India and sheds light on how the victims fought back for justice.</desc>
 	</programme>
 	<programme channel="5654" start="20261218190000 +0000" stop="20261218200000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1184</title>
+		<title>Savdhaan India - India Fights Back Episode 1261</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261218200000 +0000" stop="20261218210000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1185</title>
+		<title>Savdhaan India - India Fights Back Episode 58</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261218210000 +0000" stop="20261218220000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1185</title>
+		<title>Savdhaan India - India Fights Back Episode 666</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261218220000 +0000" stop="20261218230000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1185</title>
-		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
+		<title>Savdhaan India - Naya Adhyay Episode 216</title>
+		<desc>The host provides an in-depth analysis of some of the most shocking real-life crime stories in India and sheds light on how the victims fought back for justice.</desc>
 	</programme>
 	<programme channel="5654" start="20261218230000 +0000" stop="20261219000000 +0000">
-		<title>Savdhaan India - Nayaa Season Episode 63</title>
-		<desc>Savdhaan India returns with a new thrilling season of modern day crime showcasing upgraded criminals who are using all the tricks of trade, technology and otherwise.</desc>
+		<title>Savdhaan India - India Fights Back Episode 775</title>
+		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261219000000 +0000" stop="20261219010000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1186</title>
+		<title>Savdhaan India - India Fights Back Episode 1250</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261219010000 +0000" stop="20261219013000 +0000">
-		<title>May I Come In Madam Episode 16</title>
+		<title>May I Come In Madam Episode 22</title>
 		<desc>A rib-tickling comedy show about how Sajan tackles and overcomes everyday situations and balances life between home and work.</desc>
 	</programme>
 	<programme channel="5654" start="20261219013000 +0000" stop="20261219020000 +0000">
-		<title>Ye Hai Mohabbatein Episode 424</title>
+		<title>Ye Hai Mohabbatein Episode 411</title>
 		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
 	</programme>
 	<programme channel="5654" start="20261219020000 +0000" stop="20261219023000 +0000">
-		<title>Ye Hai Mohabbatein Episode 424</title>
+		<title>Ye Hai Mohabbatein Episode 412</title>
 		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
 	</programme>
 	<programme channel="5654" start="20261219023000 +0000" stop="20261219033000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1186</title>
+		<title>Savdhaan India - India Fights Back Episode 1841</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261219033000 +0000" stop="20261219043000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1187</title>
+		<title>Savdhaan India - India Fights Back Episode 115</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261219043000 +0000" stop="20261219053000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1188</title>
+		<title>Savdhaan India - India Fights Back Episode 1250</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261219053000 +0000" stop="20261219060000 +0000">
-		<title>May I Come In Madam Episode 16</title>
+		<title>May I Come In Madam Episode 22</title>
 		<desc>A rib-tickling comedy show about how Sajan tackles and overcomes everyday situations and balances life between home and work.</desc>
 	</programme>
 	<programme channel="5654" start="20261219060000 +0000" stop="20261219063000 +0000">
-		<title>Ye Hai Mohabbatein Episode 424</title>
+		<title>Ye Hai Mohabbatein Episode 411</title>
 		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
 	</programme>
 	<programme channel="5654" start="20261219063000 +0000" stop="20261219070000 +0000">
-		<title>Ye Hai Mohabbatein Episode 424</title>
+		<title>Ye Hai Mohabbatein Episode 412</title>
 		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
 	</programme>
 	<programme channel="5654" start="20261219070000 +0000" stop="20261219080000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1189</title>
+		<title>Savdhaan India - India Fights Back Episode 529</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261219080000 +0000" stop="20261219090000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1190</title>
+		<title>Savdhaan India - India Fights Back Episode 1841</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
-	<programme channel="5654" start="20261219090000 +0000" stop="20261219100000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1191</title>
-		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
+	<programme channel="5654" start="20261219090000 +0000" stop="20261219093000 +0000">
+		<title>Ye Hai Mohabbatein Episode 411</title>
+		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
+	</programme>
+	<programme channel="5654" start="20261219093000 +0000" stop="20261219100000 +0000">
+		<title>Ye Hai Mohabbatein Episode 412</title>
+		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
 	</programme>
 	<programme channel="5654" start="20261219100000 +0000" stop="20261219103000 +0000">
-		<title>May I Come In Madam Episode 16</title>
+		<title>May I Come In Madam Episode 22</title>
 		<desc>A rib-tickling comedy show about how Sajan tackles and overcomes everyday situations and balances life between home and work.</desc>
 	</programme>
 	<programme channel="5654" start="20261219103000 +0000" stop="20261219113000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1191</title>
+		<title>Savdhaan India - India Fights Back Episode 115</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
-	<programme channel="5654" start="20261219113000 +0000" stop="20261219120000 +0000">
-		<title>Ye Hai Mohabbatein Episode 424</title>
-		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
-	</programme>
-	<programme channel="5654" start="20261219120000 +0000" stop="20261219123000 +0000">
-		<title>Ye Hai Mohabbatein Episode 424</title>
-		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
+	<programme channel="5654" start="20261219113000 +0000" stop="20261219123000 +0000">
+		<title>Savdhaan India - India Fights Back Episode 1589</title>
+		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261219123000 +0000" stop="20261219133000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1191</title>
+		<title>Savdhaan India - India Fights Back Episode 1841</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
-	<programme channel="5654" start="20261219133000 +0000" stop="20261219143000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1192</title>
-		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
+	<programme channel="5654" start="20261219133000 +0000" stop="20261219140000 +0000">
+		<title>Ye Hai Mohabbatein Episode 413</title>
+		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
+	</programme>
+	<programme channel="5654" start="20261219140000 +0000" stop="20261219143000 +0000">
+		<title>Ye Hai Mohabbatein Episode 414</title>
+		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
 	</programme>
 	<programme channel="5654" start="20261219143000 +0000" stop="20261219150000 +0000">
-		<title>May I Come In Madam Episode 17</title>
+		<title>May I Come In Madam Episode 23</title>
 		<desc>A rib-tickling comedy show about how Sajan tackles and overcomes everyday situations and balances life between home and work.</desc>
 	</programme>
-	<programme channel="5654" start="20261219150000 +0000" stop="20261219153000 +0000">
-		<title>Ye Hai Mohabbatein Episode 425</title>
-		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
-	</programme>
-	<programme channel="5654" start="20261219153000 +0000" stop="20261219160000 +0000">
-		<title>Ye Hai Mohabbatein Episode 426</title>
-		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
-	</programme>
-	<programme channel="5654" start="20261219160000 +0000" stop="20261219170000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1192</title>
+	<programme channel="5654" start="20261219150000 +0000" stop="20261219160000 +0000">
+		<title>Savdhaan India - India Fights Back Episode 1944</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
+	<programme channel="5654" start="20261219160000 +0000" stop="20261219170000 +0000">
+		<title>Savdhaan India - Naya Adhyay Episode 9</title>
+		<desc>The host provides an in-depth analysis of some of the most shocking real-life crime stories in India and sheds light on how the victims fought back for justice.</desc>
+	</programme>
 	<programme channel="5654" start="20261219170000 +0000" stop="20261219180000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1193</title>
+		<title>Savdhaan India - India Fights Back Episode 2405</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261219180000 +0000" stop="20261219190000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1194</title>
+		<title>Savdhaan India - India Fights Back Episode 1841</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261219190000 +0000" stop="20261219200000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1195</title>
-		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
+		<title>Savdhaan India - Naya Adhyay Episode 121</title>
+		<desc>The host provides an in-depth analysis of some of the most shocking real-life crime stories in India and sheds light on how the victims fought back for justice.</desc>
 	</programme>
 	<programme channel="5654" start="20261219200000 +0000" stop="20261219210000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1196</title>
+		<title>Savdhaan India - India Fights Back Episode 1250</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261219210000 +0000" stop="20261219220000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1196</title>
+		<title>Savdhaan India - India Fights Back Episode 529</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261219220000 +0000" stop="20261219230000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1196</title>
+		<title>Savdhaan India - India Fights Back Episode 1841</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261219230000 +0000" stop="20261220000000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1197</title>
+		<title>Savdhaan India - India Fights Back Episode 115</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261220000000 +0000" stop="20261220010000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1198</title>
+		<title>Savdhaan India - India Fights Back Episode 1589</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261220010000 +0000" stop="20261220020000 +0000">
-		<title>Savdhaan India - Nayaa Season Episode 64</title>
-		<desc>Savdhaan India returns with a new thrilling season of modern day crime showcasing upgraded criminals who are using all the tricks of trade, technology and otherwise.</desc>
-	</programme>
-	<programme channel="5654" start="20261220020000 +0000" stop="20261220023000 +0000">
-		<title>Ye Hai Mohabbatein Episode 426</title>
-		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
-	</programme>
-	<programme channel="5654" start="20261220023000 +0000" stop="20261220033000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1199</title>
+		<title>Savdhaan India - India Fights Back Episode 1944</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
-	<programme channel="5654" start="20261220033000 +0000" stop="20261220043000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1200</title>
+	<programme channel="5654" start="20261220020000 +0000" stop="20261220030000 +0000">
+		<title>Savdhaan India - India Fights Back Episode 2361</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
-	<programme channel="5654" start="20261220043000 +0000" stop="20261220053000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1201</title>
+	<programme channel="5654" start="20261220030000 +0000" stop="20261220040000 +0000">
+		<title>Savdhaan India - Naya Adhyay Episode 43</title>
+		<desc>The host provides an in-depth analysis of some of the most shocking real-life crime stories in India and sheds light on how the victims fought back for justice.</desc>
+	</programme>
+	<programme channel="5654" start="20261220040000 +0000" stop="20261220050000 +0000">
+		<title>Savdhaan India - India Fights Back Episode 470</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
-	<programme channel="5654" start="20261220053000 +0000" stop="20261220060000 +0000">
-		<title>Ye Hai Mohabbatein Episode 427</title>
-		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
+	<programme channel="5654" start="20261220050000 +0000" stop="20261220060000 +0000">
+		<title>Savdhaan India - India Fights Back Episode 2009</title>
+		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261220060000 +0000" stop="20261220070000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1201</title>
+		<title>Savdhaan India - India Fights Back Episode 1669</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261220070000 +0000" stop="20261220080000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1202</title>
+		<title>Savdhaan India - India Fights Back Episode 197</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261220080000 +0000" stop="20261220110000 +0000">
-		<title>Rajini The Jailer Episode 3</title>
-		<desc>Muthuvel Pandian, a stern yet compassionate jailer, sets out to stop a gang when they try to flee their leader from prison.</desc>
+		<title>Welcome</title>
+		<desc>Welcome</desc>
 	</programme>
-	<programme channel="5654" start="20261220110000 +0000" stop="20261220113000 +0000">
-		<title>Ye Hai Mohabbatein Episode 427</title>
-		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
-	</programme>
-	<programme channel="5654" start="20261220113000 +0000" stop="20261220123000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1203</title>
+	<programme channel="5654" start="20261220110000 +0000" stop="20261220120000 +0000">
+		<title>Savdhaan India - India Fights Back Episode 1541</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
-	<programme channel="5654" start="20261220123000 +0000" stop="20261220133000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1204</title>
+	<programme channel="5654" start="20261220120000 +0000" stop="20261220130000 +0000">
+		<title>Savdhaan India - India Fights Back Episode 1923</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
-	<programme channel="5654" start="20261220133000 +0000" stop="20261220143000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1205</title>
+	<programme channel="5654" start="20261220130000 +0000" stop="20261220140000 +0000">
+		<title>Savdhaan India - India Fights Back Episode 158</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
-	<programme channel="5654" start="20261220143000 +0000" stop="20261220150000 +0000">
-		<title>Ye Hai Mohabbatein Episode 427</title>
-		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
+	<programme channel="5654" start="20261220140000 +0000" stop="20261220150000 +0000">
+		<title>Savdhaan India - India Fights Back Episode 1132</title>
+		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261220150000 +0000" stop="20261220160000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1206</title>
-		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
+		<title>Savdhaan India - Naya Adhyay Episode 145</title>
+		<desc>The host provides an in-depth analysis of some of the most shocking real-life crime stories in India and sheds light on how the victims fought back for justice.</desc>
 	</programme>
 	<programme channel="5654" start="20261220160000 +0000" stop="20261220170000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1206</title>
-		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
+		<title>Savdhaan India - Naya Adhyay Episode 288</title>
+		<desc>The host provides an in-depth analysis of some of the most shocking real-life crime stories in India and sheds light on how the victims fought back for justice.</desc>
 	</programme>
 	<programme channel="5654" start="20261220170000 +0000" stop="20261220180000 +0000">
-		<title>Savdhaan India - Nayaa Season Episode 65</title>
-		<desc>Savdhaan India returns with a new thrilling season of modern day crime showcasing upgraded criminals who are using all the tricks of trade, technology and otherwise.</desc>
+		<title>Savdhaan India - India Fights Back Episode 2333</title>
+		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261220180000 +0000" stop="20261220190000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1207</title>
+		<title>Savdhaan India - India Fights Back Episode 1541</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261220190000 +0000" stop="20261220200000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1208</title>
+		<title>Savdhaan India - India Fights Back Episode 1923</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261220200000 +0000" stop="20261220210000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1208</title>
+		<title>Savdhaan India - India Fights Back Episode 2309</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261220210000 +0000" stop="20261220220000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1208</title>
+		<title>Savdhaan India - India Fights Back Episode 1911</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261220220000 +0000" stop="20261220230000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1208</title>
+		<title>Savdhaan India - India Fights Back Episode 291</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261220230000 +0000" stop="20261221000000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1208</title>
+		<title>Savdhaan India - India Fights Back Episode 1589</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261221000000 +0000" stop="20261221010000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1209</title>
+		<title>Savdhaan India - India Fights Back Episode 291</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261221010000 +0000" stop="20261221013000 +0000">
-		<title>Na Umra Ki Seema Ho Episode 329</title>
-		<desc>Vidhi, a young woman, falls in love with Devratha, a middle-aged tycoon. Together they embark on a journey of love, and acceptance beyond the barrier of age.</desc>
+		<title>May I Come In Madam Episode 23</title>
+		<desc>A rib-tickling comedy show about how Sajan tackles and overcomes everyday situations and balances life between home and work.</desc>
 	</programme>
 	<programme channel="5654" start="20261221013000 +0000" stop="20261221020000 +0000">
-		<title>Ye Hai Mohabbatein Episode 427</title>
+		<title>Ye Hai Mohabbatein Episode 413</title>
 		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
 	</programme>
 	<programme channel="5654" start="20261221020000 +0000" stop="20261221023000 +0000">
-		<title>Ye Hai Mohabbatein Episode 427</title>
+		<title>Ye Hai Mohabbatein Episode 414</title>
 		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
 	</programme>
-	<programme channel="5654" start="20261221023000 +0000" stop="20261221030000 +0000">
-		<title>Bepannah / Fannah Ho Sabhi Duriyan Episode 221</title>
-		<desc>After their spouses betray them, Aditya and Zoya struggle with heartbreak. While he is haunted by painful memories, she refuses to lose hope, setting them on an emotional journey.</desc>
-	</programme>
-	<programme channel="5654" start="20261221030000 +0000" stop="20261221033000 +0000">
-		<title>Bepannah / Fannah Ho Sabhi Duriyan Episode 221</title>
-		<desc>After their spouses betray them, Aditya and Zoya struggle with heartbreak. While he is haunted by painful memories, she refuses to lose hope, setting them on an emotional journey.</desc>
+	<programme channel="5654" start="20261221023000 +0000" stop="20261221033000 +0000">
+		<title>Savdhaan India - Naya Adhyay Episode 107</title>
+		<desc>The host provides an in-depth analysis of some of the most shocking real-life crime stories in India and sheds light on how the victims fought back for justice.</desc>
 	</programme>
 	<programme channel="5654" start="20261221033000 +0000" stop="20261221043000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1210</title>
-		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
+		<title>Savdhaan India - Naya Adhyay Episode 163</title>
+		<desc>The host provides an in-depth analysis of some of the most shocking real-life crime stories in India and sheds light on how the victims fought back for justice.</desc>
 	</programme>
 	<programme channel="5654" start="20261221043000 +0000" stop="20261221053000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1211</title>
+		<title>Savdhaan India - India Fights Back Episode 2009</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261221053000 +0000" stop="20261221060000 +0000">
-		<title>Na Umra Ki Seema Ho Episode 329</title>
-		<desc>Vidhi, a young woman, falls in love with Devratha, a middle-aged tycoon. Together they embark on a journey of love, and acceptance beyond the barrier of age.</desc>
+		<title>May I Come In Madam Episode 23</title>
+		<desc>A rib-tickling comedy show about how Sajan tackles and overcomes everyday situations and balances life between home and work.</desc>
 	</programme>
-	<programme channel="5654" start="20261221060000 +0000" stop="20261221063000 +0000">
-		<title>Ye Hai Mohabbatein Episode 427</title>
-		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
+	<programme channel="5654" start="20261221060000 +0000" stop="20261221070000 +0000">
+		<title>Savdhaan India - Naya Adhyay Episode 127</title>
+		<desc>The host provides an in-depth analysis of some of the most shocking real-life crime stories in India and sheds light on how the victims fought back for justice.</desc>
 	</programme>
-	<programme channel="5654" start="20261221063000 +0000" stop="20261221070000 +0000">
-		<title>Ye Hai Mohabbatein Episode 427</title>
-		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
-	</programme>
-	<programme channel="5654" start="20261221070000 +0000" stop="20261221073000 +0000">
-		<title>Bepannah / Fannah Ho Sabhi Duriyan Episode 221</title>
-		<desc>After their spouses betray them, Aditya and Zoya struggle with heartbreak. While he is haunted by painful memories, she refuses to lose hope, setting them on an emotional journey.</desc>
-	</programme>
-	<programme channel="5654" start="20261221073000 +0000" stop="20261221080000 +0000">
-		<title>Bepannah / Fannah Ho Sabhi Duriyan Episode 221</title>
-		<desc>After their spouses betray them, Aditya and Zoya struggle with heartbreak. While he is haunted by painful memories, she refuses to lose hope, setting them on an emotional journey.</desc>
+	<programme channel="5654" start="20261221070000 +0000" stop="20261221080000 +0000">
+		<title>Savdhaan India - India Fights Back Episode 268</title>
+		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261221080000 +0000" stop="20261221090000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1212</title>
+		<title>Savdhaan India - India Fights Back Episode 524</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
-	<programme channel="5654" start="20261221090000 +0000" stop="20261221100000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1213</title>
-		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
+	<programme channel="5654" start="20261221090000 +0000" stop="20261221093000 +0000">
+		<title>Ye Hai Mohabbatein Episode 413</title>
+		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
+	</programme>
+	<programme channel="5654" start="20261221093000 +0000" stop="20261221100000 +0000">
+		<title>Ye Hai Mohabbatein Episode 414</title>
+		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
 	</programme>
 	<programme channel="5654" start="20261221100000 +0000" stop="20261221103000 +0000">
-		<title>Na Umra Ki Seema Ho Episode 329</title>
-		<desc>Vidhi, a young woman, falls in love with Devratha, a middle-aged tycoon. Together they embark on a journey of love, and acceptance beyond the barrier of age.</desc>
+		<title>May I Come In Madam Episode 23</title>
+		<desc>A rib-tickling comedy show about how Sajan tackles and overcomes everyday situations and balances life between home and work.</desc>
 	</programme>
 	<programme channel="5654" start="20261221103000 +0000" stop="20261221113000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1214</title>
+		<title>Savdhaan India - India Fights Back Episode 2009</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
-	<programme channel="5654" start="20261221113000 +0000" stop="20261221120000 +0000">
-		<title>Ye Hai Mohabbatein Episode 427</title>
-		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
-	</programme>
-	<programme channel="5654" start="20261221120000 +0000" stop="20261221123000 +0000">
-		<title>Ye Hai Mohabbatein Episode 427</title>
-		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
-	</programme>
-	<programme channel="5654" start="20261221123000 +0000" stop="20261221130000 +0000">
-		<title>Bepannah / Fannah Ho Sabhi Duriyan Episode 221</title>
-		<desc>After their spouses betray them, Aditya and Zoya struggle with heartbreak. While he is haunted by painful memories, she refuses to lose hope, setting them on an emotional journey.</desc>
-	</programme>
-	<programme channel="5654" start="20261221130000 +0000" stop="20261221133000 +0000">
-		<title>Bepannah / Fannah Ho Sabhi Duriyan Episode 221</title>
-		<desc>After their spouses betray them, Aditya and Zoya struggle with heartbreak. While he is haunted by painful memories, she refuses to lose hope, setting them on an emotional journey.</desc>
-	</programme>
-	<programme channel="5654" start="20261221133000 +0000" stop="20261221143000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1215</title>
+	<programme channel="5654" start="20261221113000 +0000" stop="20261221123000 +0000">
+		<title>Savdhaan India - India Fights Back Episode 1669</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
+	</programme>
+	<programme channel="5654" start="20261221123000 +0000" stop="20261221133000 +0000">
+		<title>Savdhaan India - India Fights Back Episode 197</title>
+		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
+	</programme>
+	<programme channel="5654" start="20261221133000 +0000" stop="20261221140000 +0000">
+		<title>Ye Hai Mohabbatein Episode 415</title>
+		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
+	</programme>
+	<programme channel="5654" start="20261221140000 +0000" stop="20261221143000 +0000">
+		<title>Ye Hai Mohabbatein Episode 416</title>
+		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
 	</programme>
 	<programme channel="5654" start="20261221143000 +0000" stop="20261221150000 +0000">
-		<title>Na Umra Ki Seema Ho Episode 330</title>
-		<desc>Vidhi, a young woman, falls in love with Devratha, a middle-aged tycoon. Together they embark on a journey of love, and acceptance beyond the barrier of age.</desc>
+		<title>May I Come In Madam Episode 24</title>
+		<desc>A rib-tickling comedy show about how Sajan tackles and overcomes everyday situations and balances life between home and work.</desc>
 	</programme>
-	<programme channel="5654" start="20261221150000 +0000" stop="20261221153000 +0000">
-		<title>Ye Hai Mohabbatein Episode 428</title>
-		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
+	<programme channel="5654" start="20261221150000 +0000" stop="20261221160000 +0000">
+		<title>Savdhaan India - Naya Adhyay Episode 216</title>
+		<desc>The host provides an in-depth analysis of some of the most shocking real-life crime stories in India and sheds light on how the victims fought back for justice.</desc>
 	</programme>
-	<programme channel="5654" start="20261221153000 +0000" stop="20261221160000 +0000">
-		<title>Ye Hai Mohabbatein Episode 429</title>
-		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
-	</programme>
-	<programme channel="5654" start="20261221160000 +0000" stop="20261221163000 +0000">
-		<title>Bepannah / Fannah Ho Sabhi Duriyan Episode 222</title>
-		<desc>After their spouses betray them, Aditya and Zoya struggle with heartbreak. While he is haunted by painful memories, she refuses to lose hope, setting them on an emotional journey.</desc>
-	</programme>
-	<programme channel="5654" start="20261221163000 +0000" stop="20261221170000 +0000">
-		<title>Bepannah / Fannah Ho Sabhi Duriyan Episode 223</title>
-		<desc>After their spouses betray them, Aditya and Zoya struggle with heartbreak. While he is haunted by painful memories, she refuses to lose hope, setting them on an emotional journey.</desc>
+	<programme channel="5654" start="20261221160000 +0000" stop="20261221170000 +0000">
+		<title>Savdhaan India - Naya Adhyay Episode 107</title>
+		<desc>The host provides an in-depth analysis of some of the most shocking real-life crime stories in India and sheds light on how the victims fought back for justice.</desc>
 	</programme>
 	<programme channel="5654" start="20261221170000 +0000" stop="20261221180000 +0000">
-		<title>Savdhaan India - F.I.R. Episode 43</title>
-		<desc>Honest and brave police officers are out to investigate tough cases and nab twisted criminals across the nation.</desc>
+		<title>Savdhaan India - Naya Adhyay Episode 163</title>
+		<desc>The host provides an in-depth analysis of some of the most shocking real-life crime stories in India and sheds light on how the victims fought back for justice.</desc>
 	</programme>
 	<programme channel="5654" start="20261221180000 +0000" stop="20261221190000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1216</title>
+		<title>Savdhaan India - India Fights Back Episode 2009</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261221190000 +0000" stop="20261221200000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1217</title>
+		<title>Savdhaan India - India Fights Back Episode 1589</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261221200000 +0000" stop="20261221210000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1217</title>
+		<title>Savdhaan India - India Fights Back Episode 268</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261221210000 +0000" stop="20261221220000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1217</title>
+		<title>Savdhaan India - India Fights Back Episode 524</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261221220000 +0000" stop="20261221230000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1217</title>
+		<title>Savdhaan India - India Fights Back Episode 2009</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261221230000 +0000" stop="20261222000000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1217</title>
+		<title>Savdhaan India - India Fights Back Episode 1669</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261222000000 +0000" stop="20261222010000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1218</title>
+		<title>Savdhaan India - India Fights Back Episode 197</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261222010000 +0000" stop="20261222013000 +0000">
-		<title>Na Umra Ki Seema Ho Episode 330</title>
-		<desc>Vidhi, a young woman, falls in love with Devratha, a middle-aged tycoon. Together they embark on a journey of love, and acceptance beyond the barrier of age.</desc>
+		<title>May I Come In Madam Episode 24</title>
+		<desc>A rib-tickling comedy show about how Sajan tackles and overcomes everyday situations and balances life between home and work.</desc>
 	</programme>
 	<programme channel="5654" start="20261222013000 +0000" stop="20261222020000 +0000">
-		<title>Ye Hai Mohabbatein Episode 429</title>
+		<title>Ye Hai Mohabbatein Episode 415</title>
 		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
 	</programme>
 	<programme channel="5654" start="20261222020000 +0000" stop="20261222023000 +0000">
-		<title>Ye Hai Mohabbatein Episode 429</title>
+		<title>Ye Hai Mohabbatein Episode 416</title>
 		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
 	</programme>
-	<programme channel="5654" start="20261222023000 +0000" stop="20261222030000 +0000">
-		<title>Bepannah / Fannah Ho Sabhi Duriyan Episode 223</title>
-		<desc>After their spouses betray them, Aditya and Zoya struggle with heartbreak. While he is haunted by painful memories, she refuses to lose hope, setting them on an emotional journey.</desc>
-	</programme>
-	<programme channel="5654" start="20261222030000 +0000" stop="20261222033000 +0000">
-		<title>Bepannah / Fannah Ho Sabhi Duriyan Episode 223</title>
-		<desc>After their spouses betray them, Aditya and Zoya struggle with heartbreak. While he is haunted by painful memories, she refuses to lose hope, setting them on an emotional journey.</desc>
+	<programme channel="5654" start="20261222023000 +0000" stop="20261222033000 +0000">
+		<title>Savdhaan India - India Fights Back Episode 347</title>
+		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261222033000 +0000" stop="20261222043000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1219</title>
+		<title>Savdhaan India - India Fights Back Episode 651</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261222043000 +0000" stop="20261222053000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1220</title>
+		<title>Savdhaan India - India Fights Back Episode 90</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261222053000 +0000" stop="20261222060000 +0000">
-		<title>Na Umra Ki Seema Ho Episode 330</title>
-		<desc>Vidhi, a young woman, falls in love with Devratha, a middle-aged tycoon. Together they embark on a journey of love, and acceptance beyond the barrier of age.</desc>
+		<title>May I Come In Madam Episode 24</title>
+		<desc>A rib-tickling comedy show about how Sajan tackles and overcomes everyday situations and balances life between home and work.</desc>
 	</programme>
-	<programme channel="5654" start="20261222060000 +0000" stop="20261222063000 +0000">
-		<title>Ye Hai Mohabbatein Episode 429</title>
-		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
+	<programme channel="5654" start="20261222060000 +0000" stop="20261222070000 +0000">
+		<title>Mahabharat: Ek Dharmayudh S02 Episode 16</title>
+		<desc>Surviving the deadly palace fire, the Pandavas navigate dark forests, battle fierce demons, and forge powerful new alliances under Krishna's wise guidance to reclaim their destiny.</desc>
 	</programme>
-	<programme channel="5654" start="20261222063000 +0000" stop="20261222070000 +0000">
-		<title>Ye Hai Mohabbatein Episode 429</title>
-		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
-	</programme>
-	<programme channel="5654" start="20261222070000 +0000" stop="20261222073000 +0000">
-		<title>Bepannah / Fannah Ho Sabhi Duriyan Episode 223</title>
-		<desc>After their spouses betray them, Aditya and Zoya struggle with heartbreak. While he is haunted by painful memories, she refuses to lose hope, setting them on an emotional journey.</desc>
-	</programme>
-	<programme channel="5654" start="20261222073000 +0000" stop="20261222080000 +0000">
-		<title>Bepannah / Fannah Ho Sabhi Duriyan Episode 223</title>
-		<desc>After their spouses betray them, Aditya and Zoya struggle with heartbreak. While he is haunted by painful memories, she refuses to lose hope, setting them on an emotional journey.</desc>
+	<programme channel="5654" start="20261222070000 +0000" stop="20261222080000 +0000">
+		<title>Savdhaan India - India Fights Back Episode 197</title>
+		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261222080000 +0000" stop="20261222090000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1221</title>
+		<title>Savdhaan India - India Fights Back Episode 549</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
-	<programme channel="5654" start="20261222090000 +0000" stop="20261222100000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1222</title>
-		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
+	<programme channel="5654" start="20261222090000 +0000" stop="20261222093000 +0000">
+		<title>Ye Hai Mohabbatein Episode 415</title>
+		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
+	</programme>
+	<programme channel="5654" start="20261222093000 +0000" stop="20261222100000 +0000">
+		<title>Ye Hai Mohabbatein Episode 416</title>
+		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
 	</programme>
 	<programme channel="5654" start="20261222100000 +0000" stop="20261222103000 +0000">
-		<title>Na Umra Ki Seema Ho Episode 330</title>
-		<desc>Vidhi, a young woman, falls in love with Devratha, a middle-aged tycoon. Together they embark on a journey of love, and acceptance beyond the barrier of age.</desc>
+		<title>May I Come In Madam Episode 24</title>
+		<desc>A rib-tickling comedy show about how Sajan tackles and overcomes everyday situations and balances life between home and work.</desc>
 	</programme>
 	<programme channel="5654" start="20261222103000 +0000" stop="20261222113000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1223</title>
+		<title>Savdhaan India - India Fights Back Episode 90</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
-	<programme channel="5654" start="20261222113000 +0000" stop="20261222120000 +0000">
-		<title>Ye Hai Mohabbatein Episode 429</title>
-		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
-	</programme>
-	<programme channel="5654" start="20261222120000 +0000" stop="20261222123000 +0000">
-		<title>Ye Hai Mohabbatein Episode 429</title>
-		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
-	</programme>
-	<programme channel="5654" start="20261222123000 +0000" stop="20261222130000 +0000">
-		<title>Bepannah / Fannah Ho Sabhi Duriyan Episode 223</title>
-		<desc>After their spouses betray them, Aditya and Zoya struggle with heartbreak. While he is haunted by painful memories, she refuses to lose hope, setting them on an emotional journey.</desc>
-	</programme>
-	<programme channel="5654" start="20261222130000 +0000" stop="20261222133000 +0000">
-		<title>Bepannah / Fannah Ho Sabhi Duriyan Episode 223</title>
-		<desc>After their spouses betray them, Aditya and Zoya struggle with heartbreak. While he is haunted by painful memories, she refuses to lose hope, setting them on an emotional journey.</desc>
-	</programme>
-	<programme channel="5654" start="20261222133000 +0000" stop="20261222143000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1224</title>
+	<programme channel="5654" start="20261222113000 +0000" stop="20261222123000 +0000">
+		<title>Savdhaan India - India Fights Back Episode 1944</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
+	</programme>
+	<programme channel="5654" start="20261222123000 +0000" stop="20261222133000 +0000">
+		<title>Savdhaan India - Naya Adhyay Episode 288</title>
+		<desc>The host provides an in-depth analysis of some of the most shocking real-life crime stories in India and sheds light on how the victims fought back for justice.</desc>
+	</programme>
+	<programme channel="5654" start="20261222133000 +0000" stop="20261222140000 +0000">
+		<title>Ye Hai Mohabbatein Episode 417</title>
+		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
+	</programme>
+	<programme channel="5654" start="20261222140000 +0000" stop="20261222143000 +0000">
+		<title>Ye Hai Mohabbatein Episode 418</title>
+		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
 	</programme>
 	<programme channel="5654" start="20261222143000 +0000" stop="20261222150000 +0000">
-		<title>Na Umra Ki Seema Ho Episode 331</title>
-		<desc>Vidhi, a young woman, falls in love with Devratha, a middle-aged tycoon. Together they embark on a journey of love, and acceptance beyond the barrier of age.</desc>
+		<title>May I Come In Madam Episode 25</title>
+		<desc>A rib-tickling comedy show about how Sajan tackles and overcomes everyday situations and balances life between home and work.</desc>
 	</programme>
-	<programme channel="5654" start="20261222150000 +0000" stop="20261222153000 +0000">
-		<title>Ye Hai Mohabbatein Episode 430</title>
-		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
+	<programme channel="5654" start="20261222150000 +0000" stop="20261222160000 +0000">
+		<title>Mahabharat: Ek Dharmayudh S02 Episode 17</title>
+		<desc>Surviving the deadly palace fire, the Pandavas navigate dark forests, battle fierce demons, and forge powerful new alliances under Krishna's wise guidance to reclaim their destiny.</desc>
 	</programme>
-	<programme channel="5654" start="20261222153000 +0000" stop="20261222160000 +0000">
-		<title>Ye Hai Mohabbatein Episode 431</title>
-		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
-	</programme>
-	<programme channel="5654" start="20261222160000 +0000" stop="20261222163000 +0000">
-		<title>Bepannah / Fannah Ho Sabhi Duriyan Episode 224</title>
-		<desc>After their spouses betray them, Aditya and Zoya struggle with heartbreak. While he is haunted by painful memories, she refuses to lose hope, setting them on an emotional journey.</desc>
-	</programme>
-	<programme channel="5654" start="20261222163000 +0000" stop="20261222170000 +0000">
-		<title>Bepannah / Fannah Ho Sabhi Duriyan Episode 225</title>
-		<desc>After their spouses betray them, Aditya and Zoya struggle with heartbreak. While he is haunted by painful memories, she refuses to lose hope, setting them on an emotional journey.</desc>
+	<programme channel="5654" start="20261222160000 +0000" stop="20261222170000 +0000">
+		<title>Savdhaan India - India Fights Back Episode 347</title>
+		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261222170000 +0000" stop="20261222180000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1225</title>
+		<title>Savdhaan India - India Fights Back Episode 651</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261222180000 +0000" stop="20261222190000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1226</title>
+		<title>Savdhaan India - India Fights Back Episode 90</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261222190000 +0000" stop="20261222200000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1227</title>
+		<title>Savdhaan India - India Fights Back Episode 2202</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261222200000 +0000" stop="20261222210000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1228</title>
+		<title>Savdhaan India - India Fights Back Episode 197</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261222210000 +0000" stop="20261222220000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1228</title>
+		<title>Savdhaan India - India Fights Back Episode 549</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261222220000 +0000" stop="20261222230000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1228</title>
+		<title>Savdhaan India - India Fights Back Episode 90</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261222230000 +0000" stop="20261223000000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1229</title>
+		<title>Savdhaan India - India Fights Back Episode 1944</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261223000000 +0000" stop="20261223010000 +0000">
-		<title>Savdhaan India - Nayaa Season Episode 66</title>
-		<desc>Savdhaan India returns with a new thrilling season of modern day crime showcasing upgraded criminals who are using all the tricks of trade, technology and otherwise.</desc>
+		<title>Savdhaan India - Naya Adhyay Episode 288</title>
+		<desc>The host provides an in-depth analysis of some of the most shocking real-life crime stories in India and sheds light on how the victims fought back for justice.</desc>
 	</programme>
 	<programme channel="5654" start="20261223010000 +0000" stop="20261223013000 +0000">
-		<title>May I Come In Madam Episode 17</title>
+		<title>May I Come In Madam Episode 25</title>
 		<desc>A rib-tickling comedy show about how Sajan tackles and overcomes everyday situations and balances life between home and work.</desc>
 	</programme>
 	<programme channel="5654" start="20261223013000 +0000" stop="20261223020000 +0000">
-		<title>Ye Hai Mohabbatein Episode 431</title>
+		<title>Ye Hai Mohabbatein Episode 417</title>
 		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
 	</programme>
 	<programme channel="5654" start="20261223020000 +0000" stop="20261223023000 +0000">
-		<title>Ye Hai Mohabbatein Episode 431</title>
+		<title>Ye Hai Mohabbatein Episode 418</title>
 		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
 	</programme>
 	<programme channel="5654" start="20261223023000 +0000" stop="20261223033000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1229</title>
+		<title>Savdhaan India - India Fights Back Episode 1496</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261223033000 +0000" stop="20261223043000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1230</title>
+		<title>Savdhaan India - India Fights Back Episode 829</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261223043000 +0000" stop="20261223053000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1231</title>
+		<title>Savdhaan India - India Fights Back Episode 1541</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261223053000 +0000" stop="20261223060000 +0000">
-		<title>May I Come In Madam Episode 17</title>
+		<title>May I Come In Madam Episode 25</title>
 		<desc>A rib-tickling comedy show about how Sajan tackles and overcomes everyday situations and balances life between home and work.</desc>
 	</programme>
-	<programme channel="5654" start="20261223060000 +0000" stop="20261223063000 +0000">
-		<title>Ye Hai Mohabbatein Episode 431</title>
-		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
-	</programme>
-	<programme channel="5654" start="20261223063000 +0000" stop="20261223070000 +0000">
-		<title>Ye Hai Mohabbatein Episode 431</title>
-		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
+	<programme channel="5654" start="20261223060000 +0000" stop="20261223070000 +0000">
+		<title>Mahabharat: Ek Dharmayudh S02 Episode 17</title>
+		<desc>Surviving the deadly palace fire, the Pandavas navigate dark forests, battle fierce demons, and forge powerful new alliances under Krishna's wise guidance to reclaim their destiny.</desc>
 	</programme>
 	<programme channel="5654" start="20261223070000 +0000" stop="20261223080000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1232</title>
-		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
+		<title>Savdhaan India - Naya Adhyay Episode 288</title>
+		<desc>The host provides an in-depth analysis of some of the most shocking real-life crime stories in India and sheds light on how the victims fought back for justice.</desc>
 	</programme>
 	<programme channel="5654" start="20261223080000 +0000" stop="20261223090000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1233</title>
+		<title>Savdhaan India - India Fights Back Episode 2333</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
-	<programme channel="5654" start="20261223090000 +0000" stop="20261223100000 +0000">
-		<title>Savdhaan India - Nayaa Season Episode 67</title>
-		<desc>Savdhaan India returns with a new thrilling season of modern day crime showcasing upgraded criminals who are using all the tricks of trade, technology and otherwise.</desc>
+	<programme channel="5654" start="20261223090000 +0000" stop="20261223093000 +0000">
+		<title>Ye Hai Mohabbatein Episode 417</title>
+		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
+	</programme>
+	<programme channel="5654" start="20261223093000 +0000" stop="20261223100000 +0000">
+		<title>Ye Hai Mohabbatein Episode 418</title>
+		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
 	</programme>
 	<programme channel="5654" start="20261223100000 +0000" stop="20261223103000 +0000">
-		<title>May I Come In Madam Episode 17</title>
+		<title>May I Come In Madam Episode 25</title>
 		<desc>A rib-tickling comedy show about how Sajan tackles and overcomes everyday situations and balances life between home and work.</desc>
 	</programme>
 	<programme channel="5654" start="20261223103000 +0000" stop="20261223113000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1233</title>
+		<title>Savdhaan India - India Fights Back Episode 1541</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
-	<programme channel="5654" start="20261223113000 +0000" stop="20261223120000 +0000">
-		<title>Ye Hai Mohabbatein Episode 431</title>
-		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
-	</programme>
-	<programme channel="5654" start="20261223120000 +0000" stop="20261223123000 +0000">
-		<title>Ye Hai Mohabbatein Episode 431</title>
-		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
+	<programme channel="5654" start="20261223113000 +0000" stop="20261223123000 +0000">
+		<title>Savdhaan India - India Fights Back Episode 1923</title>
+		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
 	<programme channel="5654" start="20261223123000 +0000" stop="20261223133000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1233</title>
+		<title>Savdhaan India - India Fights Back Episode 158</title>
 		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
 	</programme>
-	<programme channel="5654" start="20261223133000 +0000" stop="20261223143000 +0000">
-		<title>Savdhaan India - India Fights Back Episode 1234</title>
-		<desc>See shocking crime stories based on real life events. The show focuses on stories where justice was delivered.</desc>
+	<programme channel="5654" start="20261223133000 +0000" stop="20261223140000 +0000">
+		<title>Ye Hai Mohabbatein Episode 419</title>
+		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
+	</programme>
+	<programme channel="5654" start="20261223140000 +0000" stop="20261223143000 +0000">
+		<title>Ye Hai Mohabbatein Episode 420</title>
+		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
 	</programme>
 	<programme channel="5654" start="20261223143000 +0000" stop="20261223150000 +0000">
-		<title>May I Come In Madam Episode 18</title>
+		<title>May I Come In Madam Episode 26</title>
 		<desc>A rib-tickling comedy show about how Sajan tackles and overcomes everyday situations and balances life between home and work.</desc>
-	</programme>
-	<programme channel="5654" start="20261223150000 +0000" stop="20261223153000 +0000">
-		<title>Ye Hai Mohabbatein Episode 432</title>
-		<desc>A Tamil dentist and Punjabi businessman fall in love, navigating family expectations, parenting, and emotional complexities across cultures.</desc>
 	</programme>
 	<programme channel="5656" start="20261216160000 +0000" stop="20261216163000 +0000">
 		<title>Yeh Rishta Kya Kehlata Hai Episode 5378</title>
